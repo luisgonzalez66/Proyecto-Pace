@@ -9,7 +9,7 @@ name: Regenerar y publicar las unidades
 #   5. actualiza la página de descargas «Última versión» (Releases, etiqueta ultima-version), con enlaces fijos a:
 #      SCORM_CURSO_COMPLETO.zip, PACE_CURSO_COMPLETO.html, PAQUETE_UNIDAD_0N.zip, EDITOR_PACE.zip, CATALOGO_PREGUNTAS_PACE.xlsx
 #      e INFORME_ESTADISTICO_PACE.html (app de informe, también publicada en informe/).
-#   (Si cambió el motor del curso, también regenera editor/motor_bundle.js.)
+#   (Si cambió el motor del curso o MathJax (editor/tex-svg.js), también regenera editor/motor_bundle.js.)
 # Así cada docente solo sube su JSON (y sus recursos); nadie necesita ejecutar construir_curso.py.
 # Si alguien sube a mano archivos de unidades/uN/html/, también se regeneran y quedan bien.
 
@@ -23,6 +23,7 @@ on:
       - 'herramientas/curso_completo/**'
       - 'herramientas/informe_app/**'
       - 'editor/motor_bundle.js'
+      - 'editor/tex-svg.js'
       - '.github/workflows/publicar_unidades.yml'
   workflow_dispatch:
 
@@ -67,7 +68,7 @@ jobs:
         run: |
           MODOS=sitio
           # El motor del editor solo se regenera si cambió el motor del curso (o si el flujo se ejecuta a mano).
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null | grep -q '^herramientas/curso_completo/'; then MODOS="sitio motor"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null | grep -qE '^(herramientas/curso_completo/|editor/tex-svg\.js$)'; then MODOS="sitio motor"; fi
           echo "Modos: $MODOS"
           if ! out=$(python3 herramientas/curso_completo/construir_curso.py "$RUNNER_TEMP/scorm" $MODOS 2>&1); then
             echo "::error title=Falló la regeneración de las páginas::$(echo "$out" | tail -4 | tr '\n' ' ')"

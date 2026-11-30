@@ -8,8 +8,9 @@ bundle=open(HERE+'/motor_base.js').read()
 mm=re.search(r'["\']([A-Za-z0-9+/=]{1000,})["\']',bundle)
 motor=zipfile.ZipFile(io.BytesIO(base64.b64decode(mm.group(1))))
 app=motor.read('app.js').decode(); idx=motor.read('index.html').decode()
-# MathJax con la extensión «color» incluida (\textcolor, \color...): ver mathjax_color.js
-TEXSVG=motor.read('mathjax/tex-svg.js')+b'\n'+open(HERE+'/mathjax_color.js','rb').read()
+# MathJax: versión completa (tex-svg-full.js 3.2.1, con todas las extensiones: \textcolor, \cancel, \boldsymbol...).
+# La única copia está en editor/tex-svg.js; reemplaza a la del motor original, que intentaba descargar las extensiones y fallaba sin conexión.
+TEXSVG=open(REPO+'/editor/tex-svg.js','rb').read()
 portal=open(REPO+'/index.html',encoding='utf8').read()
 def sub1(s, old, new, count=1):
     assert s.count(old)==count, (s.count(old), old[:90])

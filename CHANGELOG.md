@@ -1,5 +1,12 @@
 # Versiones del curso (SCORM único)
 
+## 30-11-2026 · Fórmulas: MathJax completo y detector en el editor
+
+- **Problema:** las fórmulas con comandos de extensiones de MathJax (`\textcolor`, `\color`, `\cancel`, `\boldsymbol`…) se veían rotas, por ejemplo «\textcolorred·» en I·6 Fracciones equivalentes. MathJax intentaba descargar esas extensiones aparte y fallaba dentro del paquete.
+- **Ahora:** el curso, las páginas de las unidades y el editor usan la versión completa de MathJax 3.2.1, con todas las extensiones incluidas (unos 170 KB más). Se compararon las 24.561 fórmulas de las tres unidades: solo cambian las 4 con `\textcolor`, que ahora se ven bien. No se incluye *physics* (`\abs`…): cambiaría `\div`. Para valor absoluto, `|x|` o `\lvert x\rvert`.
+- **Detector en el editor:** «Revisar errores» y la exportación avisan de las fórmulas que no se verán bien (comando desconocido, llaves incompletas, `$` sin pareja, color no válido…), con la estación y el lugar. No impide exportar. Archivo: `editor/formulas.js`.
+- Archivos: `editor/tex-svg.js`, `editor/formulas.js`, `editor/editor.js`, `herramientas/curso_completo/construir_curso.py`; el flujo de publicación regenera también `motor_bundle.js` si cambia `editor/tex-svg.js`.
+
 ## 27-11-2026 · Guardado: un avance de otra versión ya no bloquea SiveducMD
 
 - **Problema:** si el intento de SiveducMD traía un avance guardado por una versión anterior del curso que la actual no sabía leer («⚠ Datos no reconocidos»), o un intento con nota pero sin detalle («⚠ Faltan datos detallados»), el curso bloqueaba el guardado para no sobrescribirlo y mostraba «La conexión SCORM no está disponible. No se registra avance.», aunque la conexión funcionaba.
