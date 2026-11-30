@@ -3190,9 +3190,9 @@
      "kind": "number",
      "q": "Resuelve la ecuación:\n$$2(x + 4) + 23 = 6$$\n\nEscribe el valor de $x$.",
      "answer": "-25/2",
-     "why": "Restamos $23$: $2(x + 4) = -17$. Distribuimos: $2x + 8 = -17$.\nRestamos $8$: $2x = -25$.\nDividimos entre $2$: $x=-\\frac{25}{2}",
+     "why": "Restamos $23$: $2(x + 4) = -17$. Distribuimos: $2x + 8 = -17$.\nRestamos $8$: $2x = -25$.\nDividimos entre $2$: $x=-\\frac{25}{2}$",
      "level": 2,
-     "solution": "Restamos $23$: $2(x + 4) = -17$. Distribuimos: $2x + 8 = -17$.\nRestamos $8$: $2x = -25$.\nDividimos entre $2$: $x=-\\frac{25}{2}"
+     "solution": "Restamos $23$: $2(x + 4) = -17$. Distribuimos: $2x + 8 = -17$.\nRestamos $8$: $2x = -25$.\nDividimos entre $2$: $x=-\\frac{25}{2}$"
     },
     {
      "type": "input",
