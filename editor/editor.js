@@ -224,18 +224,27 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelec
 function classify(msg){return /falta|obligatori|necesita|crea al menos|elige|repetido/i.test(msg)?'Obligatorio':/máximo|caracteres|demasiado grande|admite hasta|entre \d/i.test(msg)?'Límite':'Formato inválido';}
 function tabOf(msg){return /Explora/.test(msg)?'explore':/Aplica/.test(msg)?'check':/práctica|pregunta/i.test(msg)?'practice':'learn';}
 function collectIssues(){const out=[];if(!unit)return out;const seen=new Set();
- const add=(o)=>{const k=o.station+'|'+o.msg;if(seen.has(k))return;seen.add(k);out.push(o);};
+ const add=(o)=>{const k=o.station+'|'+(o.aviso?o.where+'|':'')+o.msg;if(seen.has(k))return;seen.add(k);out.push(o);};
  unit.stations.forEach((s,i)=>{const L=s.learn;if(L&&L.steps){exList(L).forEach((St,n)=>(St&&St.items||[]).forEach((it,k)=>{if(stepNeeds(it))add({station:i,tab:'learn',ex:n,step:k,kind:'Obligatorio',where:'Estación '+(i+1)+' · Ejemplo '+(n+1)+' · Paso '+(k+1),msg:'Falta una explicación: escribe el comentario breve o el título o el texto del cálculo auxiliar.'});}));}
   try{PACEValidation.validate({...unit,stations:[s]},resources);}catch(e){const msg=String(e.message).replace(/^Estación 1: /,'');if(/falta una explicación/.test(msg))return;add({station:i,tab:tabOf(msg),kind:classify(msg),where:'Estación '+(i+1)+(s.title?' · '+s.title:''),msg});}});
  try{PACEValidation.validate(unit,resources);}catch(e){const m=String(e.message);if(!out.some(o=>m.includes(o.msg.slice(0,30))||/falta una explicación/.test(m))){const mm=/^Estación (\d+)/.exec(m);add({station:mm?Number(mm[1])-1:-1,tab:tabOf(m),kind:classify(m),where:mm?'Estación '+mm[1]:'Unidad',msg:m.replace(/^Estación \d+: /,'')});}}
+ formulaIssues().forEach(add);
  return out;}
+/* Fórmulas que MathJax no puede dibujar (formulas.js): avisos que no bloquean la exportación. */
+function formulaIssues(){if(!unit||!window.PACEFormulas)return [];
+ const tabFor=p=>p[0]==='practice'?'practice':(p[0]==='checks'||p[0]==='check')?'check':p[0]==='explore'?'explore':'learn';
+ return PACEFormulas.check(unit).map(f=>{const s=unit.stations[f.station],p=f.path,o={station:f.station,tab:tabFor(p),kind:'Fórmula',aviso:true,where:'Estación '+(f.station+1)+(s&&s.title?' · '+s.title:'')+' · '+f.where,msg:f.msg+(f.tex?' — en: '+(f.tex.length>70?f.tex.slice(0,70)+'…':f.tex):'')};
+  if(p[0]==='learn'&&(p[1]==='steps'||p[1]==='more')){const ex=p[1]==='steps'?0:p[2]+1,ii=p.indexOf('items');if(ii>0&&typeof p[ii+1]==='number'){o.ex=ex;o.step=p[ii+1];}}
+  return o;});}
+function issuesHead(list){const a=list.filter(o=>o.aviso).length,e=list.length-a,pl=n=>n===1?'':'s';
+ return (e?e+' punto'+pl(e)+' por corregir antes de exportar':'')+(e&&a?' · ':'')+(a?a+' fórmula'+pl(a)+' que no se '+(a===1?'verá':'verán')+' bien (no impide exportar)':'');}
 function showIssues(list){const box=$('issuesBox');if(!list.length){box.classList.add('hidden');return;}
- box.innerHTML=`<div class="issues-in" role="region" aria-label="Errores por corregir"><div class="inline-head"><strong>${list.length} punto${list.length===1?'':'s'} por corregir antes de exportar</strong><button type="button" class="btn small-btn" id="issuesClose">Cerrar</button></div><ol>${list.map((o,n)=>`<li><button type="button" class="issue-go" data-issue="${n}"><span class="issue-kind k-${o.kind[0]}">${o.kind}</span><b>${esc(o.where)}</b> — ${esc(o.msg)}</button></li>`).join('')}</ol></div>`;box.classList.remove('hidden');window.__issues=list;}
+ box.innerHTML=`<div class="issues-in" role="region" aria-label="Errores por corregir"><div class="inline-head"><strong>${issuesHead(list)}</strong><button type="button" class="btn small-btn" id="issuesClose">Cerrar</button></div><ol>${list.map((o,n)=>`<li><button type="button" class="issue-go" data-issue="${n}"><span class="issue-kind k-${o.kind[0]}">${o.kind}</span><b>${esc(o.where)}</b> — ${esc(o.msg)}</button></li>`).join('')}</ol></div>`;box.classList.remove('hidden');window.__issues=list;}
 $('issuesBox').addEventListener('click',e=>{if(e.target.id==='issuesClose'){$('issuesBox').classList.add('hidden');return;}const b=e.target.closest('[data-issue]');if(!b)return;const o=window.__issues[Number(b.dataset.issue)];if(!o||o.station<0)return;
  selected=o.station;renderStationList();renderStationEditor();setEdTab(o.tab);
  if(o.ex!==undefined){const s=station();exOpenBy[s.id]=o.ex;exActive=o.ex;renderLearnEditor();const f=document.querySelector('.learn-step[data-ex="'+o.ex+'"][data-step="'+o.step+'"] [data-ls="why"]');if(f){f.scrollIntoView({block:'center'});f.focus();}}
  else{const pane=document.querySelector('.ed-pane[data-pane="'+o.tab+'"]');if(pane)pane.scrollIntoView({block:'start'});}});
-$('checkErrors').onclick=()=>{if(!unit)return;const l=collectIssues();if(l.length)showIssues(l);else{$('issuesBox').classList.add('hidden');status('Revisión completa: no se encontraron errores. Puedes exportar.');}};
+$('checkErrors').onclick=()=>{if(!unit)return;const l=collectIssues(),mj=!window.PACEFormulas||PACEFormulas.ready()?'':'Las fórmulas no se revisaron: el renderizado matemático aún está cargando. Vuelve a pulsar en unos segundos.';if(l.length){showIssues(l);if(mj)status(mj);}else{$('issuesBox').classList.add('hidden');status('Revisión completa: no se encontraron errores. Puedes exportar.'+(mj?' '+mj:''));}};
 /* ---- Borrador local (solo el contenido de la unidad; los archivos adjuntos salen con la exportación) ---- */
 var draftTimer=null;const draftKey=()=>unit?'pace_draft_'+unit.id:null;
 function saveDraft(manual){const k=draftKey();if(!k)return;try{localStorage.setItem(k,JSON.stringify({savedAt:Date.now(),file:unitFile,unit}));if(manual)status('Borrador guardado en este navegador ('+new Date().toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'})+'). La exportación sigue siendo la copia oficial.');}catch(e){if(manual)alertMessage('No se pudo guardar el borrador (almacenamiento lleno o bloqueado). Exporta el ZIP para conservar tu trabajo.',true);}}
@@ -380,6 +389,7 @@ async function run(o){
   $('pxEnd').innerHTML=`<p class="px-msg ok">✓ <b>Descarga iniciada:</b> ${esc(name)} (${mb(blob.size)}) · tiempo total ${el}.<br>El navegador indica cuándo termina de guardarse el archivo.${o.mode==='html'||o.mode==='scorm'||o.mode==='mapas'||o.mode==='banco'?'<br>Esta opción no guarda el JSON editable: para conservar tus cambios usa «Respaldo editable» o «Paquete completo».':''}</p>`;
   $('pxBtns').innerHTML='<button type="button" class="btn" id="pxAgain">Exportar otra cosa</button><button type="button" class="btn primary" id="pxClose">Cerrar</button>';
   status('Exportado: '+name+(o.mode==='respaldo'||o.mode==='completo'?'':' · el JSON editable no se guardó con esta opción'));
+  {let fa=[];try{fa=formulaIssues();}catch(_){}if(fa.length){$('pxEnd').insertAdjacentHTML('beforeend',`<p class="px-msg">⚠ <b>${fa.length} fórmula${fa.length===1?'':'s'} no se ${fa.length===1?'verá':'verán'} bien.</b> El archivo se exportó igual; la lista quedó abierta en el editor (al cerrar esta ventana).</p>`);showIssues(fa);}}
  }catch(e){
   R.running=false;clearInterval(timer);if(R.cur>=0&&R.state[R.cur]==='run')R.state[R.cur]='bad';paint();
   const where=R.cur>=0?ST[R.stages[R.cur]]:'Inicio',cancel=R.cancel;

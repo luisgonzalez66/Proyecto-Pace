@@ -8,6 +8,9 @@ bundle=open(HERE+'/motor_base.js').read()
 mm=re.search(r'["\']([A-Za-z0-9+/=]{1000,})["\']',bundle)
 motor=zipfile.ZipFile(io.BytesIO(base64.b64decode(mm.group(1))))
 app=motor.read('app.js').decode(); idx=motor.read('index.html').decode()
+# MathJax: versión completa (tex-svg-full.js 3.2.1, con todas las extensiones: \textcolor, \cancel, \boldsymbol...).
+# La única copia está en editor/tex-svg.js; reemplaza a la del motor original, que intentaba descargar las extensiones y fallaba sin conexión.
+TEXSVG=open(REPO+'/editor/tex-svg.js','rb').read()
 portal=open(REPO+'/index.html',encoding='utf8').read()
 def sub1(s, old, new, count=1):
     assert s.count(old)==count, (s.count(old), old[:90])
@@ -296,7 +299,8 @@ man=sub1(man,'</resource></resources>',''.join(f'<file href="tour/{n}"/>' for n 
 path=OUT+'/SCORM_CURSO_COMPLETO.zip'
 with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
     z.writestr('imsmanifest.xml',man); z.writestr('index.html',i2); z.writestr('app.js',a)
-    for f in ['styles.css','mathjax/tex-svg.js','contract.js','content_text.js']: z.writestr(f,motor.read(f))
+    for f in ['styles.css','contract.js','content_text.js']: z.writestr(f,motor.read(f))
+    z.writestr('mathjax/tex-svg.js',TEXSVG)
     z.writestr('data.js',datajs(units,'curso_completo'))
     for n,b in tour.items(): z.writestr('tour/'+n,b)
 print(path, os.path.getsize(path)//1024,'KB')
@@ -317,7 +321,7 @@ if 'sitio' in sys.argv[2:]:
         open(d+'/index.html','w',encoding='utf8').write(idx_u)
         open(d+'/app.js','w',encoding='utf8').write(a)
         for f in ['styles.css','contract.js','content_text.js']: open(d+'/'+f,'wb').write(motor.read(f))
-        open(d+'/mathjax/tex-svg.js','wb').write(motor.read('mathjax/tex-svg.js'))
+        open(d+'/mathjax/tex-svg.js','wb').write(TEXSVG)
         dj=datajs([units[i]],'individual_u'+n).replace('curso completo','generado desde u'+n,1)
         dj=re.sub(r'const PACE_BUILD=\{[^}]*\};',lambda m:'const PACE_BUILD={"scope":"individual_u'+n+'","showWeek4":false,"portal":"../../../index.html#curso"};',dj)
         open(d+'/data.js','w',encoding='utf8').write(dj)
@@ -338,7 +342,7 @@ if 'sitio' in sys.argv[2:]:
     open(d+'/index.html','w',encoding='utf8').write(i3)
     open(d+'/app.js','w',encoding='utf8').write(a)
     for f in ['styles.css','contract.js','content_text.js']: open(d+'/'+f,'wb').write(motor.read(f))
-    open(d+'/mathjax/tex-svg.js','wb').write(motor.read('mathjax/tex-svg.js'))
+    open(d+'/mathjax/tex-svg.js','wb').write(TEXSVG)
     open(d+'/data.js','w',encoding='utf8').write(datajs(units,'curso_completo'))
     print('sitio',d)
 
@@ -357,6 +361,7 @@ if 'motor' in sys.argv[2:]:
             data=motor.read(info.filename)
             if info.filename=='app.js': data=a.encode('utf8')
             elif info.filename=='index.html': data=idx_m.encode('utf8')
+            elif info.filename=='mathjax/tex-svg.js': data=TEXSVG
             z.writestr(info.filename,data)
     open(REPO+'/editor/motor_bundle.js','w').write('window.PACE_MOTOR_ZIP_BASE64="'+base64.b64encode(buf.getvalue()).decode()+'";')
     print('motor', REPO+'/editor/motor_bundle.js', len(buf.getvalue())//1024,'KB')
