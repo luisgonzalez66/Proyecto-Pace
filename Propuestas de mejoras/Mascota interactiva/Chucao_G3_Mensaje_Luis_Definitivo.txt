@@ -1,0 +1,49 @@
+PACE UACh — Integración del Chucao interactivo
+
+Hola Luis:
+
+Finalmente hemos concluido y aprobado el desarrollo artístico del Chucao interactivo.
+
+Te comparto el paquete G3, preparado específicamente para facilitar su incorporación al motor del proyecto mediante tu IA.
+
+El paquete contiene:
+
+- Las cinco etapas evolutivas.
+- Las cinco variantes de cada etapa (Normal y APAE).
+- Las 95 acciones aprobadas.
+- Los 285 recursos gráficos WebP.
+- Un reproductor independiente y optimizado.
+- Documentación técnica, ejemplos de integración y pruebas.
+
+La metodología definitiva corresponde a secuencias de poses generativas. No requiere Blender, rigging, servicios externos ni generación de imágenes durante la ejecución.
+
+La guía técnica se elaboró considerando el commit f53ff74 de main. Naturalmente, deberá contrastarse con las actualizaciones posteriores del repositorio.
+
+COMPORTAMIENTOS SUGERIDOS
+
+- Reposo: movimientos ocasionales y discretos.
+- Saludo: bienvenida e interacción voluntaria.
+- Celebración: logros académicos relevantes.
+- Aprende: pasar página.
+- Practica: escribir en el cuaderno.
+- Aplica: señalar la pizarra.
+- Explora: observar mediante la lupa.
+
+Podría evaluarse la activación automática de los gestos contextuales al ingresar por primera vez a cada sección de una estación, además de permitir su activación voluntaria.
+
+Es importante evitar movimientos que distraigan al estudiante y conservar la posibilidad de utilizar el Chucao en modo estático.
+
+INTEGRACIÓN
+
+- Mantener las reglas vigentes de evolución mediante el avance GLOBAL del curso.
+- Conservar el mecanismo actual de guardado del progreso.
+- No modificar las poses ni los tiempos de las animaciones aprobadas.
+- Mantener el Chucao estático como respaldo.
+- Incorporar los recursos al proceso de construcción y exportación SCORM.
+- Verificar el funcionamiento en computadores y teléfonos.
+
+Sugiero realizar primero la integración en la vista docente de GitHub, revisar allí el resultado y posteriormente validar el SCORM en SiveducMD, incluyendo la reanudación de intentos y la conservación del progreso académico.
+
+El paquete incluye una guía detallada que puedes proporcionar directamente a tu IA para realizar la integración.
+
+El desarrollo artístico se encuentra cerrado. Los ajustes posteriores deberían concentrarse exclusivamente en la integración, los comportamientos y la experiencia del estudiante.
