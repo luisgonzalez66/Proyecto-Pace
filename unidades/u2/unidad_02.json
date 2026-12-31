@@ -30,7 +30,7 @@
       "group": 0,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Una expresión algebraica combina números, letras y operaciones. Las letras representan cantidades que pueden variar. Cada sumando es un término; su factor numérico, incluido el signo, es el coeficiente.\n\nEn $-3x^2+5x-7$, los coeficientes son $-3$ y $5$, y $-7$ es el término independiente. Para **traducir** un enunciado, elegimos una letra para el número desconocido y escribimos cada operación en el orden en que se aplica. Evaluar consiste en reemplazar las letras por números y respetar la prioridad de las operaciones.",
+      "concept": "Usamos letras para representar cantidades que no conocemos o que pueden cambiar. En $-3x^2+5x-7$ hay tres **términos**, cada uno con su signo. Los **coeficientes** son $-3$ y $5$; $-7$ es el **término independiente**, porque no tiene letra.\n\n**Traducir** es escribir un enunciado con símbolos: elegimos una letra para el número desconocido y seguimos el orden de las operaciones. **Evaluar** es reemplazar la letra por un número y calcular.",
       "example": "En $4x^2-3x+2$, evaluamos para $x=-2$.\n$$4(-2)^2-3(-2)+2=16+6+2=24$$\nEl exponente afecta al valor completo $(-2)$; su cuadrado es $4$. Verifica calculando cada término por separado y sumando: $16+6+2=24$.",
       "media": [],
       "practice": [
@@ -123,7 +123,7 @@
             "$2(x + 4)$"
           ],
           "correct": 1,
-          "why": "Se escribe en el orden en que se dice: «el doble de un número, aumentado en 4» es $2x + 4$.",
+          "why": "Primero se duplica el número, $2x$, y después se suma $4$: $2x+4$.",
           "level": 1,
           "fb": [
             "«El doble» es multiplicar por $2$, no elevar al cuadrado.",
@@ -138,16 +138,16 @@
             "$3x$",
             "$x^{3}$",
             "$x + 3$",
-            "$3 + x$"
+            "$\\frac{x}{3}$"
           ],
           "correct": 0,
-          "why": "Se escribe en el orden en que se dice: «el triple de un número» es $3x$.",
+          "why": "«El triple» es multiplicar por $3$: $3\\cdot x=3x$.",
           "level": 1,
           "fb": [
             "",
             "«El triple» es multiplicar por $3$, no elevar al cubo.",
             "«El triple» es multiplicar por $3$, no sumar $3$.",
-            "«El triple» es multiplicar por $3$, no sumar $3$."
+            "Eso es la tercera parte del número: «el triple» multiplica, no divide."
           ]
         },
         {
@@ -159,7 +159,7 @@
             "$x + 7$"
           ],
           "correct": 1,
-          "why": "Se escribe en el orden en que se dice: «un número disminuido en 7» es $x - 7$.",
+          "why": "Se parte del número y se le resta $7$: $x-7$. En una resta el orden importa.",
           "level": 1,
           "fb": [
             "«Disminuido» indica una resta, no una multiplicación.",
@@ -177,7 +177,7 @@
             "$x + 8$"
           ],
           "correct": 1,
-          "why": "Se escribe en el orden en que se dice: «un número disminuido en 8» es $x - 8$.",
+          "why": "Se parte del número y se le resta $8$: $x-8$. En una resta el orden importa.",
           "level": 1,
           "fb": [
             "«Disminuido» indica una resta, no una multiplicación.",
@@ -195,7 +195,7 @@
             "$2x + 3$"
           ],
           "correct": 2,
-          "why": "Se escribe en el orden en que se dice: «el cuadrado de un número, aumentado en 3» es $x^{2} + 3$.",
+          "why": "Primero se eleva el número al cuadrado, $x^2$, y después se suma $3$: $x^2+3$.",
           "level": 1,
           "fb": [
             "El número que se suma no es un exponente.",
@@ -207,16 +207,16 @@
         {
           "q": "¿Qué expresión representa «el doble de un número, aumentado en 2»? Usa $x$ para el número.",
           "options": [
-            "$2 + 2x$",
+            "$x + 4$",
             "$2x + 2$",
             "$x^{2} + 2$",
             "$2(x + 2)$"
           ],
           "correct": 1,
-          "why": "Se escribe en el orden en que se dice: «el doble de un número, aumentado en 2» es $2x + 2$.",
+          "why": "Primero se duplica el número, $2x$, y después se suma $2$: $2x+2$.",
           "level": 1,
           "fb": [
-            "El $2$ debe multiplicar al número.",
+            "«El doble» es multiplicar por $2$, no sumar $2$.",
             "",
             "«El doble» es multiplicar por $2$, no elevar al cuadrado.",
             "Así se suma antes de duplicar: primero se duplica el número y después se suma."
@@ -231,7 +231,7 @@
             "$x^{5}$"
           ],
           "correct": 2,
-          "why": "Se escribe en el orden en que se dice: «el cuadrado de un número, aumentado en 5» es $x^{2} + 5$.",
+          "why": "Primero se eleva el número al cuadrado, $x^2$, y después se suma $5$: $x^2+5$.",
           "level": 1,
           "fb": [
             "Así se eleva la suma completa; la frase eleva solo el número y después suma.",
@@ -383,7 +383,7 @@
             "$(x + 5)^{2}$"
           ],
           "correct": 0,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Se suman dos cosas: el cuadrado del número, $x^2$, y $5$. El cuadrado afecta solo al número: $x^2+5$.",
           "level": 2,
           "fb": [
             "",
@@ -401,7 +401,7 @@
             "$2 + x + 3$"
           ],
           "correct": 1,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Lo que se duplica es la suma completa, $x+3$. Por eso va entre paréntesis: $2(x+3)$.",
           "level": 2,
           "fb": [
             "«El doble» es multiplicar por $2$, no elevar al cuadrado.",
@@ -419,7 +419,7 @@
             "$(x + 7)^{2}$"
           ],
           "correct": 0,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Lo que se duplica es la suma completa, $x+7$. Por eso va entre paréntesis: $2(x+7)$.",
           "level": 2,
           "fb": [
             "",
@@ -437,7 +437,7 @@
             "$3x - 5$"
           ],
           "correct": 2,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Lo que se triplica es la diferencia completa, $x-5$. Por eso va entre paréntesis: $3(x-5)$.",
           "level": 2,
           "fb": [
             "«El triple» es multiplicar por $3$, no elevar al cubo.",
@@ -455,7 +455,7 @@
             "$3x - 6$"
           ],
           "correct": 3,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Se restan dos cosas: el triple del número, $3x$, y $6$. Solo el número se triplica: $3x-6$.",
           "level": 2,
           "fb": [
             "Así se triplica la diferencia completa; la frase triplica solo el número y después resta.",
@@ -473,7 +473,7 @@
             "$2 + x + 5$"
           ],
           "correct": 0,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Lo que se duplica es la suma completa, $x+5$. Por eso va entre paréntesis: $2(x+5)$.",
           "level": 2,
           "fb": [
             "",
@@ -491,7 +491,7 @@
             "$(x + 9)^{2}$"
           ],
           "correct": 2,
-          "why": "Fíjate en qué operación se hace **al final**: «el doble de la suma» multiplica la suma completa; «la suma del cuadrado» eleva solo el número.",
+          "why": "Se suman dos cosas: el cuadrado del número, $x^2$, y $9$. El cuadrado afecta solo al número: $x^2+9$.",
           "level": 2,
           "fb": [
             "Solo el número va al cuadrado; el otro sumando no.",
@@ -643,7 +643,7 @@
             "$(a - b)^{2}$"
           ],
           "correct": 0,
-          "why": "Se traduce cada parte en orden: «la diferencia de los cuadrados de $a$ y $b$» es $a^{2} - b^{2}$.",
+          "why": "Primero se eleva cada letra al cuadrado, $a^2$ y $b^2$, y después se restan: $a^2-b^2$.",
           "level": 3,
           "fb": [
             "",
@@ -658,16 +658,16 @@
             "$x^{2} + 1$",
             "$x + (x + 1)$",
             "$x(x + 1)$",
-            "$2x + 1$"
+            "$x\\cdot 2x$"
           ],
           "correct": 2,
-          "why": "Se traduce cada parte en orden: «el producto de dos números consecutivos (el menor es $x$)» es $x(x + 1)$.",
+          "why": "Si el menor es $x$, el siguiente es $x+1$. Su producto es $x(x+1)$; el paréntesis indica que $x$ multiplica a todo $x+1$.",
           "level": 3,
           "fb": [
             "El consecutivo de $x$ es $x+1$, y se multiplica por $x$ completo.",
             "Eso es la suma de los consecutivos; se pide el producto.",
             "",
-            "Eso es la suma de los dos consecutivos, no su producto."
+            "El consecutivo de $x$ es $x+1$; $2x$ es el doble."
           ]
         },
         {
@@ -679,7 +679,7 @@
             "$2(a + b) + 8$"
           ],
           "correct": 2,
-          "why": "Se traduce cada parte en orden: «el promedio de $a$ y $b$, aumentado en 8» es $\\frac{a + b}{2} + 8$.",
+          "why": "El promedio es la suma dividida por $2$: $\\frac{a+b}{2}$. Después se suma $8$, fuera de la fracción.",
           "level": 3,
           "fb": [
             "Así el número también se divide por $2$; se suma después de promediar.",
@@ -697,7 +697,7 @@
             "$\\frac{a + b + 9}{2}$"
           ],
           "correct": 0,
-          "why": "Se traduce cada parte en orden: «el promedio de $a$ y $b$, aumentado en 9» es $\\frac{a + b}{2} + 9$.",
+          "why": "El promedio es la suma dividida por $2$: $\\frac{a+b}{2}$. Después se suma $9$, fuera de la fracción.",
           "level": 3,
           "fb": [
             "",
@@ -715,7 +715,7 @@
             "$2(a + b) + 4$"
           ],
           "correct": 2,
-          "why": "Se traduce cada parte en orden: «el promedio de $a$ y $b$, aumentado en 4» es $\\frac{a + b}{2} + 4$.",
+          "why": "El promedio es la suma dividida por $2$: $\\frac{a+b}{2}$. Después se suma $4$, fuera de la fracción.",
           "level": 3,
           "fb": [
             "El promedio divide la suma completa $a+b$ por $2$.",
@@ -733,7 +733,7 @@
             "$4 + p + b$"
           ],
           "correct": 0,
-          "why": "La expresión correcta es $4(p + b)$: cada parte del enunciado corresponde a una operación.",
+          "why": "Cada persona gasta $p+b$ pesos. Son $4$ personas, así que se multiplica el gasto completo: $4(p+b)$.",
           "level": 3,
           "fb": [
             "",
@@ -751,7 +751,7 @@
             "$6g + c$"
           ],
           "correct": 1,
-          "why": "La expresión correcta es $6 + cg$: cada parte del enunciado corresponde a una operación.",
+          "why": "Los $6$ mil pesos fijos se pagan una sola vez. Los $g$ GB extra cuestan $c\\cdot g$. En total: $6+cg$ mil pesos.",
           "level": 3,
           "fb": [
             "El cargo fijo se paga una vez: no se multiplica por los GB.",
@@ -769,7 +769,7 @@
             "$5p + b$"
           ],
           "correct": 2,
-          "why": "La expresión correcta es $5(p + b)$: cada parte del enunciado corresponde a una operación.",
+          "why": "Cada persona gasta $p+b$ pesos. Son $5$ personas, así que se multiplica el gasto completo: $5(p+b)$.",
           "level": 3,
           "fb": [
             "Cada persona compra también una entrada: las entradas se multiplican por la cantidad de personas.",
@@ -787,7 +787,7 @@
             "$x + (2x + 5)$"
           ],
           "correct": 1,
-          "why": "La expresión correcta es $2x + 2(2x + 5)$: cada parte del enunciado corresponde a una operación.",
+          "why": "El largo es $2x+5$. El perímetro suma dos anchos y dos largos: $2x+2(2x+5)$.",
           "level": 3,
           "fb": [
             "El largo es el **doble** del ancho más el número.",
@@ -805,7 +805,7 @@
             "$7c + g$"
           ],
           "correct": 1,
-          "why": "La expresión correcta es $7 + cg$: cada parte del enunciado corresponde a una operación.",
+          "why": "Los $7$ mil pesos fijos se pagan una sola vez. Los $g$ GB extra cuestan $c\\cdot g$. En total: $7+cg$ mil pesos.",
           "level": 3,
           "fb": [
             "El cargo fijo se paga una vez: no se multiplica por los GB.",
@@ -984,7 +984,7 @@
       "example4": "Evalúa $\\frac{9 x^{2}}{2} - 6 x + 26$ para $x=8$. Escribe solo el número.\n\nResultado: $266$.\nSustituye cada aparición de $x$ por $8$ y respeta potencias y paréntesis: el valor es $266$.",
       "learn": {
         "goal": "Al terminar podrás **traducir** un enunciado a una expresión algebraica, identificar sus términos y coeficientes y calcular su **valor numérico** reemplazando las letras.",
-        "idea": "Una expresión algebraica combina números, letras y operaciones. Las letras representan cantidades que pueden variar. Cada sumando es un término; su factor numérico, incluido el signo, es el coeficiente.\n\nEn $-3x^2+5x-7$, los coeficientes son $-3$ y $5$, y $-7$ es el término independiente. Para **traducir** un enunciado, elegimos una letra para el número desconocido y escribimos cada operación en el orden en que se aplica. Evaluar consiste en reemplazar las letras por números y respetar la prioridad de las operaciones.",
+        "idea": "Usamos letras para representar cantidades que no conocemos o que pueden cambiar. En $-3x^2+5x-7$ hay tres **términos**, cada uno con su signo. Los **coeficientes** son $-3$ y $5$; $-7$ es el **término independiente**, porque no tiene letra.\n\n**Traducir** es escribir un enunciado con símbolos: elegimos una letra para el número desconocido y seguimos el orden de las operaciones. **Evaluar** es reemplazar la letra por un número y calcular.",
         "steps": {
           "title": "Identificamos los términos y coeficientes de $-3x^2+5x-7$.",
           "items": [
@@ -1024,7 +1024,7 @@
               },
               {
                 "math": "18-9+1=10",
-                "why": "Después la multiplicación y, al final, las sumas y restas. El valor es $10$. **El desarrollo termina aquí.**"
+                "why": "Después la multiplicación y, al final, las sumas y restas. El valor es $10$."
               }
             ]
           },
@@ -1045,7 +1045,7 @@
               },
               {
                 "math": "16+6+2=24",
-                "why": "Sumamos. El valor es $24$. **El desarrollo termina aquí.**"
+                "why": "Sumamos. El valor es $24$."
               }
             ]
           },
@@ -1070,7 +1070,7 @@
               },
               {
                 "math": "2(x+5)-3",
-                "why": "«Disminuido en $3$»: se resta al final. **El desarrollo termina aquí.**"
+                "why": "«Disminuido en $3$»: se resta al final."
               }
             ]
           }
@@ -1126,7 +1126,7 @@
       "group": 0,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Dos términos son semejantes cuando tienen las mismas variables elevadas a los mismos exponentes. Por ejemplo, $3x^2$ y $-5x^2$ son semejantes; $3x$ y $3x^2$ no lo son.\n\nPara reducirlos, suma sus coeficientes y conserva la parte literal: $ax^n+bx^n=(a+b)x^n$. Simplificar cambia la escritura, pero no el valor de la expresión para ningún valor de las variables.",
+      "concept": "Tres cuadernos más cinco cuadernos son ocho cuadernos. Con las letras pasa lo mismo: $3x^2+5x^2=8x^2$. Se suman los coeficientes y la parte literal, $x^2$, no cambia.\n\nEsto solo funciona con **términos semejantes**: las mismas letras con los mismos exponentes. Por eso $3x$ y $3x^2$ no se pueden juntar.",
       "example": "Reduce $3x^2+5x-7x^2+2x$.\nAgrupa: $(3-7)x^2+(5+2)x=-4x^2+7x$.\nVerifica con $x=2$: la expresión original vale $12+10-28+4=-2$ y la reducida vale $-16+14=-2$. Esta prueba numérica ayuda a detectar errores; la distributiva justifica la identidad.",
       "media": [],
       "practice": [
@@ -1835,7 +1835,7 @@
           "kind": "number",
           "q": "Al reducir $x + \\frac{3x}{2} - 2x$, ¿cuál es el coeficiente de $x$? Escribe el número (puede ser una fracción, por ejemplo $3/4$).",
           "answer": "1/2",
-          "why": "Se suman las fracciones: $\\frac{3}{3}+\\frac{3}{2}-2=\\frac{1}{2}$.",
+          "why": "Sumamos los coeficientes; cuando no se escribe un número delante de $x$, el coeficiente es $1$. $1+\\frac{3}{2}-2=\\frac{1}{2}$.",
           "level": 3
         },
         {
@@ -1843,7 +1843,7 @@
           "kind": "number",
           "q": "Al reducir $x + \\frac{2x}{3} - x$, ¿cuál es el coeficiente de $x$? Escribe el número (puede ser una fracción, por ejemplo $3/4$).",
           "answer": "2/3",
-          "why": "Se suman las fracciones: $\\frac{2}{2}+\\frac{2}{3}-1=\\frac{2}{3}$.",
+          "why": "Sumamos los coeficientes; cuando no se escribe un número delante de $x$, el coeficiente es $1$. $1+\\frac{2}{3}-1=\\frac{2}{3}$.",
           "level": 3
         },
         {
@@ -1851,7 +1851,7 @@
           "kind": "number",
           "q": "Al reducir $x + \\frac{x}{2} - 2x$, ¿cuál es el coeficiente de $x$? Escribe el número (puede ser una fracción, por ejemplo $3/4$).",
           "answer": "-1/2",
-          "why": "Se suman las fracciones: $\\frac{3}{3}+\\frac{3}{6}-2=\\frac{-1}{2}$.",
+          "why": "Sumamos los coeficientes; cuando no se escribe un número delante de $x$, el coeficiente es $1$. $1+\\frac{1}{2}-2=-\\frac{1}{2}$.",
           "level": 3
         },
         {
@@ -1859,7 +1859,7 @@
           "kind": "number",
           "q": "Al reducir $x + \\frac{2x}{3} - 2x$, ¿cuál es el coeficiente de $x$? Escribe el número (puede ser una fracción, por ejemplo $3/4$).",
           "answer": "-1/3",
-          "why": "Se suman las fracciones: $\\frac{2}{2}+\\frac{2}{3}-2=\\frac{-1}{3}$.",
+          "why": "Sumamos los coeficientes; cuando no se escribe un número delante de $x$, el coeficiente es $1$. $1+\\frac{2}{3}-2=-\\frac{1}{3}$.",
           "level": 3
         },
         {
@@ -1867,7 +1867,7 @@
           "kind": "number",
           "q": "Al reducir $\\frac{2x}{3} + \\frac{x}{3} - 2x$, ¿cuál es el coeficiente de $x$? Escribe el número (puede ser una fracción, por ejemplo $3/4$).",
           "answer": "-1",
-          "why": "Se suman las fracciones: $\\frac{2}{3}+\\frac{2}{6}-2=-1$.",
+          "why": "Sumamos los coeficientes; cuando no se escribe un número delante de $x$, el coeficiente es $1$. $\\frac{2}{3}+\\frac{1}{3}-2=-1$.",
           "level": 3
         },
         {
@@ -2058,7 +2058,7 @@
           ]
         },
         {
-          "q": "En un laboratorio hay $3$ frascos de masa $m$ gramos y $4$ cajas, cada una con $1$ frascos iguales. ¿Qué expresión da la masa total de los frascos?",
+          "q": "En un laboratorio hay $3$ frascos de masa $m$ gramos y $4$ cajas, cada una con $1$ frasco igual a los anteriores. ¿Qué expresión da la masa total de los frascos?",
           "options": [
             "$12m$",
             "$7m$",
@@ -2170,7 +2170,7 @@
       "example4": "Reduce los términos semejantes: $4 x^{2} + 7 x - \\left(13 x^{2} - 65 x\\right)$.\n\nResultado: $4 x^{2} + 7 x - \\left(13 x^{2} - 65 x\\right)$.\nAgrupa únicamente términos con las mismas letras y exponentes, suma sus coeficientes y conserva la parte literal: $4 x^{2} + 7 x - \\left(13 x^{2} - 65 x\\right)$.",
       "learn": {
         "goal": "Al terminar podrás reconocer **términos semejantes** y reducirlos sumando sus coeficientes, sin cambiar el valor de la expresión.",
-        "idea": "Dos términos son semejantes cuando tienen las mismas variables elevadas a los mismos exponentes. Por ejemplo, $3x^2$ y $-5x^2$ son semejantes; $3x$ y $3x^2$ no lo son.\n\nPara reducirlos, suma sus coeficientes y conserva la parte literal: $ax^n+bx^n=(a+b)x^n$. Simplificar cambia la escritura, pero no el valor de la expresión para ningún valor de las variables.",
+        "idea": "Tres cuadernos más cinco cuadernos son ocho cuadernos. Con las letras pasa lo mismo: $3x^2+5x^2=8x^2$. Se suman los coeficientes y la parte literal, $x^2$, no cambia.\n\nEsto solo funciona con **términos semejantes**: las mismas letras con los mismos exponentes. Por eso $3x$ y $3x^2$ no se pueden juntar.",
         "steps": {
           "title": "Reducimos $5x+3x-2x$.",
           "items": [
@@ -2184,11 +2184,11 @@
             },
             {
               "math": "6x",
-              "why": "Resultado reducido. **El desarrollo termina aquí.**"
+              "why": "Resultado reducido."
             },
             {
               "math": "x=1:\\quad 5+3-2=6\\ \\checkmark",
-              "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, la expresión original y la reducida valen lo mismo."
+              "why": "**Verificación:** con $x=1$, la expresión original y la reducida valen lo mismo. Si dieran distinto, habría un error."
             }
           ]
         },
@@ -2210,11 +2210,11 @@
               },
               {
                 "math": "-4x^2+7x",
-                "why": "$x^2$ y $x$ **no son semejantes**: no se pueden juntar. **El desarrollo termina aquí.**"
+                "why": "$x^2$ y $x$ **no son semejantes**: no se pueden juntar."
               },
               {
                 "math": "x=2:\\quad 12+10-28+4=-2,\\quad -16+14=-2\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=2$, ambas expresiones valen $-2$."
+                "why": "**Verificación:** con $x=2$, ambas expresiones valen $-2$."
               }
             ]
           },
@@ -2231,7 +2231,7 @@
               },
               {
                 "math": "6xy+2x^2y",
-                "why": "Resultado reducido. **El desarrollo termina aquí.**"
+                "why": "Resultado reducido."
               }
             ]
           },
@@ -2248,7 +2248,7 @@
               },
               {
                 "math": "\\tfrac{1}{4}x",
-                "why": "Sumamos: $2+3-4=1$. **El desarrollo termina aquí.**"
+                "why": "Sumamos: $2+3-4=1$."
               }
             ]
           }
@@ -2309,7 +2309,7 @@
       "group": 0,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "La propiedad distributiva permite multiplicar un término por una suma: $a(b+c)=ab+ac$. Cada sumando debe recibir el factor exterior. Si el factor es negativo, aplica la regla de signos a cada producto.\n\nAl multiplicar potencias de una misma base se suman sus exponentes: $x^m x^n=x^{m+n}$. Después de distribuir, reduce los términos semejantes. Un signo menos delante de un paréntesis cambia todos sus signos.",
+      "concept": "El área del rectángulo se puede calcular de una vez, $a(b+c)$, o sumando sus dos partes, $ab+ac$. Es la **propiedad distributiva**: el factor de afuera multiplica a **cada** término del paréntesis, con su signo.\n\nUn signo menos delante equivale a multiplicar por $-1$: cambia todos los signos de adentro. Al multiplicar potencias de igual base, los exponentes se suman: $x\\cdot x^2=x^3$.",
       "example": "Desarrolla $-2x(3x-4)+x^2$.\nDistribuye: $-6x^2+8x+x^2$.\nReduce: $-5x^2+8x$.\nVerifica con $x=1$: $-2(3-4)+1=3$, y $-5+8=3$.",
       "media": [],
       "practice": [
@@ -2748,7 +2748,7 @@
             "$3x - 2$"
           ],
           "correct": 1,
-          "why": "$-3$ multiplica a $x$ y a $-3$: $-3x+9$. Luego $c$: $7-3x+9=-3x + 16$.",
+          "why": "El $-3$ multiplica a los dos términos del paréntesis: $-3\\cdot x=-3x$ y $-3\\cdot(-3)=+9$. Queda $7-3x+9=-3x+16$.",
           "level": 2,
           "fb": [
             "$(-3)\\cdot(-3)$ es positivo.",
@@ -2766,7 +2766,7 @@
             "$4x - 2$"
           ],
           "correct": 0,
-          "why": "$-4$ multiplica a $x$ y a $-2$: $-4x+8$. Luego $c$: $6-4x+8=-4x + 14$.",
+          "why": "El $-4$ multiplica a los dos términos del paréntesis: $-4\\cdot x=-4x$ y $-4\\cdot(-2)=+8$. Queda $6-4x+8=-4x+14$.",
           "level": 2,
           "fb": [
             "",
@@ -2784,7 +2784,7 @@
             "$5x - 7$"
           ],
           "correct": 2,
-          "why": "$-5$ multiplica a $x$ y a $-2$: $-5x+10$. Luego $c$: $3-5x+10=-5x + 13$.",
+          "why": "El $-5$ multiplica a los dos términos del paréntesis: $-5\\cdot x=-5x$ y $-5\\cdot(-2)=+10$. Queda $3-5x+10=-5x+13$.",
           "level": 2,
           "fb": [
             "No se puede restar $3-5$: el $5$ multiplica al paréntesis.",
@@ -3016,41 +3016,41 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Desarrolla y reduce $x\\left(5x - 4\\right) - 3\\left(x + 4\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
+          "q": "Desarrolla y reduce $x\\left(5x - 4\\right) - 3\\left(x^{2} + 4\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
           "answer": "2",
-          "why": "$x\\cdot 5x=5x^2$ y $-3\\cdot x^2=-3x^2$: el coeficiente es $2$.",
+          "why": "$x\\cdot 5x=5x^2$ y $-3\\cdot x^2=-3x^2$. Al reducir, el coeficiente de $x^2$ es $5-3=2$.",
           "level": 3
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Desarrolla y reduce $x\\left(4x - 1\\right) - 3\\left(x - 2\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
+          "q": "Desarrolla y reduce $x\\left(4x - 1\\right) - 3\\left(x^{2} - 2\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
           "answer": "1",
-          "why": "$x\\cdot 4x=4x^2$ y $-3\\cdot x^2=-3x^2$: el coeficiente es $1$.",
+          "why": "$x\\cdot 4x=4x^2$ y $-3\\cdot x^2=-3x^2$. Al reducir, el coeficiente de $x^2$ es $4-3=1$.",
           "level": 3
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Desarrolla y reduce $x\\left(3x - 2\\right) - 3\\left(x - 5\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
+          "q": "Desarrolla y reduce $x\\left(3x - 2\\right) - 3\\left(x^{2} - 5\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
           "answer": "0",
-          "why": "$x\\cdot 3x=3x^2$ y $-3\\cdot x^2=-3x^2$: el coeficiente es $0$.",
+          "why": "$x\\cdot 3x=3x^2$ y $-3\\cdot x^2=-3x^2$. Al reducir, el coeficiente de $x^2$ es $3-3=0$.",
           "level": 3
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Desarrolla y reduce $x\\left(2x + 3\\right) - 5\\left(x - 6\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
+          "q": "Desarrolla y reduce $x\\left(2x + 3\\right) - 5\\left(x^{2} - 6\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
           "answer": "-3",
-          "why": "$x\\cdot 2x=2x^2$ y $-5\\cdot x^2=-5x^2$: el coeficiente es $-3$.",
+          "why": "$x\\cdot 2x=2x^2$ y $-5\\cdot x^2=-5x^2$. Al reducir, el coeficiente de $x^2$ es $2-5=-3$.",
           "level": 3
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Desarrolla y reduce $x\\left(2x - 3\\right) - 4\\left(x - 4\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
+          "q": "Desarrolla y reduce $x\\left(2x - 3\\right) - 4\\left(x^{2} - 4\\right)$. ¿Cuál es el coeficiente de $x^{2}$? Escribe solo el número.",
           "answer": "-2",
-          "why": "$x\\cdot 2x=2x^2$ y $-4\\cdot x^2=-4x^2$: el coeficiente es $-2$.",
+          "why": "$x\\cdot 2x=2x^2$ y $-4\\cdot x^2=-4x^2$. Al reducir, el coeficiente de $x^2$ es $2-4=-2$.",
           "level": 3
         },
         {
@@ -3393,7 +3393,7 @@
       "example4": "Desarrolla y reduce: $- 4 x^{2} + 4 x \\left(15 x - 9\\right) + 60 x$.\n\nResultado: $56 x^{2} + 24 x$.\nDistribuye cada factor sobre todos los términos del paréntesis y luego reduce términos semejantes: $56 x^{2} + 24 x$.",
       "learn": {
         "goal": "Al terminar podrás eliminar paréntesis con la **propiedad distributiva**, cuidando los signos, y reducir el resultado.",
-        "idea": "La propiedad distributiva permite multiplicar un término por una suma: $a(b+c)=ab+ac$. Cada sumando debe recibir el factor exterior. Si el factor es negativo, aplica la regla de signos a cada producto.\n\nAl multiplicar potencias de una misma base se suman sus exponentes: $x^m x^n=x^{m+n}$. Después de distribuir, reduce los términos semejantes. Un signo menos delante de un paréntesis cambia todos sus signos.",
+        "idea": "El área del rectángulo se puede calcular de una vez, $a(b+c)$, o sumando sus dos partes, $ab+ac$. Es la **propiedad distributiva**: el factor de afuera multiplica a **cada** término del paréntesis, con su signo.\n\nUn signo menos delante equivale a multiplicar por $-1$: cambia todos los signos de adentro. Al multiplicar potencias de igual base, los exponentes se suman: $x\\cdot x^2=x^3$.",
         "steps": {
           "title": "Desarrollamos $3(2x-5)$.",
           "items": [
@@ -3407,7 +3407,7 @@
             },
             {
               "math": "6x-15",
-              "why": "Multiplicamos. **El desarrollo termina aquí.**"
+              "why": "Multiplicamos."
             }
           ]
         },
@@ -3425,11 +3425,11 @@
               },
               {
                 "math": "-5x^2+8x",
-                "why": "Reducimos los términos semejantes en $x^2$. **El desarrollo termina aquí.**"
+                "why": "Reducimos los términos semejantes en $x^2$."
               },
               {
                 "math": "x=1:\\quad -2(3-4)+1=3,\\quad -5+8=3\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $3$."
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $3$."
               }
             ]
           },
@@ -3446,7 +3446,7 @@
               },
               {
                 "math": "3x+3",
-                "why": "Reducimos. **El desarrollo termina aquí.**"
+                "why": "Reducimos."
               }
             ]
           },
@@ -3459,11 +3459,11 @@
               },
               {
                 "math": "-x+9",
-                "why": "Reducimos: $2x-3x=-x$ y $6+3=9$. **El desarrollo termina aquí.**"
+                "why": "Reducimos: $2x-3x=-x$ y $6+3=9$."
               },
               {
                 "math": "x=1:\\quad 2\\cdot4-3\\cdot0=8,\\quad -1+9=8\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $8$."
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $8$."
               }
             ]
           }
@@ -3523,7 +3523,7 @@
       "group": 1,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "El cuadrado de una suma es el producto del binomio por sí mismo. Al distribuir aparecen dos productos cruzados iguales, que se suman.\n\nLa identidad es $(a+b)^2=a^2+2ab+b^2$. Recuerda el cuadrado del primer término, el doble producto y el cuadrado del segundo. No se puede elevar cada sumando por separado y omitir $2ab$.",
+      "concept": "Elevar al cuadrado es multiplicar por sí mismo: $(a+b)(a+b)=a^2+ab+ab+b^2$. Los dos productos $ab$ se juntan en $2ab$, el **doble producto**.\n\nPor eso $(a+b)^2=a^2+2ab+b^2$. En la figura son los dos rectángulos: si escribes solo $a^2+b^2$, faltan.",
       "example": "Desarrolla $(2x+3)^2$.\nCuadrados: $(2x)^2=4x^2$ y $3^2=9$.\nDoble producto: $2(2x)(3)=12x$.\nResultado: $4x^2+12x+9$. Verifica con $x=1$: $5^2=25$ y $4+12+9=25$.",
       "media": [],
       "practice": [
@@ -3710,7 +3710,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 8\\right)^{2}=x^{2} + \\square\\,x + 64$",
+          "q": "Completa el número que falta: $\\left(x + 8\\right)^{2}=x^{2} + \\square\\,x + 64$. Escribe solo el número.",
           "answer": "16",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 8=16x$.",
           "level": 1
@@ -3718,7 +3718,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 4\\right)^{2}=x^{2} + \\square\\,x + 16$",
+          "q": "Completa el número que falta: $\\left(x + 4\\right)^{2}=x^{2} + \\square\\,x + 16$. Escribe solo el número.",
           "answer": "8",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 4=8x$.",
           "level": 1
@@ -3726,7 +3726,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 5\\right)^{2}=x^{2} + \\square\\,x + 25$",
+          "q": "Completa el número que falta: $\\left(x + 5\\right)^{2}=x^{2} + \\square\\,x + 25$. Escribe solo el número.",
           "answer": "10",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 5=10x$.",
           "level": 1
@@ -3734,7 +3734,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 2\\right)^{2}=x^{2} + \\square\\,x + 4$",
+          "q": "Completa el número que falta: $\\left(x + 2\\right)^{2}=x^{2} + \\square\\,x + 4$. Escribe solo el número.",
           "answer": "4",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 2=4x$.",
           "level": 1
@@ -3742,7 +3742,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 7\\right)^{2}=x^{2} + \\square\\,x + 49$",
+          "q": "Completa el número que falta: $\\left(x + 7\\right)^{2}=x^{2} + \\square\\,x + 49$. Escribe solo el número.",
           "answer": "14",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 7=14x$.",
           "level": 1
@@ -3750,7 +3750,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 2\\right)^{2}=x^{2} + 4x + \\square$",
+          "q": "Completa el número que falta: $\\left(x + 2\\right)^{2}=x^{2} + 4x + \\square$. Escribe solo el número.",
           "answer": "4",
           "why": "El último término es el cuadrado del segundo: $2^2=4$ (siempre positivo).",
           "level": 1
@@ -3758,7 +3758,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 5\\right)^{2}=x^{2} + 10x + \\square$",
+          "q": "Completa el número que falta: $\\left(x + 5\\right)^{2}=x^{2} + 10x + \\square$. Escribe solo el número.",
           "answer": "25",
           "why": "El último término es el cuadrado del segundo: $5^2=25$ (siempre positivo).",
           "level": 1
@@ -3766,7 +3766,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 9\\right)^{2}=x^{2} + 18x + \\square$",
+          "q": "Completa el número que falta: $\\left(x + 9\\right)^{2}=x^{2} + 18x + \\square$. Escribe solo el número.",
           "answer": "81",
           "why": "El último término es el cuadrado del segundo: $9^2=81$ (siempre positivo).",
           "level": 1
@@ -3774,7 +3774,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 4\\right)^{2}=x^{2} + 8x + \\square$",
+          "q": "Completa el número que falta: $\\left(x + 4\\right)^{2}=x^{2} + 8x + \\square$. Escribe solo el número.",
           "answer": "16",
           "why": "El último término es el cuadrado del segundo: $4^2=16$ (siempre positivo).",
           "level": 1
@@ -3782,7 +3782,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x + 8\\right)^{2}=x^{2} + 16x + \\square$",
+          "q": "Completa el número que falta: $\\left(x + 8\\right)^{2}=x^{2} + 16x + \\square$. Escribe solo el número.",
           "answer": "64",
           "why": "El último término es el cuadrado del segundo: $8^2=64$ (siempre positivo).",
           "level": 1
@@ -3790,7 +3790,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2x + 7\\right)^{2}=4x^{2} + \\square\\,x + 49$",
+          "q": "Completa el número que falta: $\\left(2x + 7\\right)^{2}=4x^{2} + \\square\\,x + 49$. Escribe solo el número.",
           "answer": "28",
           "why": "Doble producto: $2\\cdot 2x\\cdot 7=28x$.",
           "level": 2
@@ -3798,7 +3798,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(5x + 5\\right)^{2}=25x^{2} + \\square\\,x + 25$",
+          "q": "Completa el número que falta: $\\left(5x + 5\\right)^{2}=25x^{2} + \\square\\,x + 25$. Escribe solo el número.",
           "answer": "50",
           "why": "Doble producto: $2\\cdot 5x\\cdot 5=50x$.",
           "level": 2
@@ -3806,7 +3806,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2x + 4\\right)^{2}=4x^{2} + \\square\\,x + 16$",
+          "q": "Completa el número que falta: $\\left(2x + 4\\right)^{2}=4x^{2} + \\square\\,x + 16$. Escribe solo el número.",
           "answer": "16",
           "why": "Doble producto: $2\\cdot 2x\\cdot 4=16x$.",
           "level": 2
@@ -3814,7 +3814,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(5x + 7\\right)^{2}=25x^{2} + \\square\\,x + 49$",
+          "q": "Completa el número que falta: $\\left(5x + 7\\right)^{2}=25x^{2} + \\square\\,x + 49$. Escribe solo el número.",
           "answer": "70",
           "why": "Doble producto: $2\\cdot 5x\\cdot 7=70x$.",
           "level": 2
@@ -3822,7 +3822,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(3x + 4\\right)^{2}=9x^{2} + \\square\\,x + 16$",
+          "q": "Completa el número que falta: $\\left(3x + 4\\right)^{2}=9x^{2} + \\square\\,x + 16$. Escribe solo el número.",
           "answer": "24",
           "why": "Doble producto: $2\\cdot 3x\\cdot 4=24x$.",
           "level": 2
@@ -4230,7 +4230,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(5a + 3b\\right)^{2}=25a^{2} + \\square\\,ab + 9b^{2}$",
+          "q": "Completa el número que falta: $\\left(5a + 3b\\right)^{2}=25a^{2} + \\square\\,ab + 9b^{2}$. Escribe solo el número.",
           "answer": "30",
           "why": "Doble producto: $2\\cdot 5a\\cdot 3b=30ab$.",
           "level": 3
@@ -4238,7 +4238,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2a + 3b\\right)^{2}=4a^{2} + \\square\\,ab + 9b^{2}$",
+          "q": "Completa el número que falta: $\\left(2a + 3b\\right)^{2}=4a^{2} + \\square\\,ab + 9b^{2}$. Escribe solo el número.",
           "answer": "12",
           "why": "Doble producto: $2\\cdot 2a\\cdot 3b=12ab$.",
           "level": 3
@@ -4246,7 +4246,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(5a + 2b\\right)^{2}=25a^{2} + \\square\\,ab + 4b^{2}$",
+          "q": "Completa el número que falta: $\\left(5a + 2b\\right)^{2}=25a^{2} + \\square\\,ab + 4b^{2}$. Escribe solo el número.",
           "answer": "20",
           "why": "Doble producto: $2\\cdot 5a\\cdot 2b=20ab$.",
           "level": 3
@@ -4254,7 +4254,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2a + 5b\\right)^{2}=4a^{2} + \\square\\,ab + 25b^{2}$",
+          "q": "Completa el número que falta: $\\left(2a + 5b\\right)^{2}=4a^{2} + \\square\\,ab + 25b^{2}$. Escribe solo el número.",
           "answer": "20",
           "why": "Doble producto: $2\\cdot 2a\\cdot 5b=20ab$.",
           "level": 3
@@ -4262,7 +4262,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(3a + 5b\\right)^{2}=9a^{2} + \\square\\,ab + 25b^{2}$",
+          "q": "Completa el número que falta: $\\left(3a + 5b\\right)^{2}=9a^{2} + \\square\\,ab + 25b^{2}$. Escribe solo el número.",
           "answer": "30",
           "why": "Doble producto: $2\\cdot 3a\\cdot 5b=30ab$.",
           "level": 3
@@ -4537,7 +4537,7 @@
       "example4": "Desarrolla $\\left(\\frac{9 x}{2} + 8 y\\right)^{2}$.\n\nResultado: $\\frac{81 x^{2}}{4} + 72 x y + 64 y^{2}$.\nUsa el cuadrado del primero, más el doble producto, más el cuadrado del segundo: $\\frac{81 x^{2}}{4} + 72 x y + 64 y^{2}$.",
       "learn": {
         "goal": "Al terminar podrás desarrollar el **cuadrado de una suma** con la identidad $(a+b)^2=a^2+2ab+b^2$, sin olvidar el doble producto.",
-        "idea": "El cuadrado de una suma es el producto del binomio por sí mismo. Al distribuir aparecen dos productos cruzados iguales, que se suman.\n\nLa identidad es $(a+b)^2=a^2+2ab+b^2$. Recuerda el cuadrado del primer término, el doble producto y el cuadrado del segundo. No se puede elevar cada sumando por separado y omitir $2ab$.",
+        "idea": "Elevar al cuadrado es multiplicar por sí mismo: $(a+b)(a+b)=a^2+ab+ab+b^2$. Los dos productos $ab$ se juntan en $2ab$, el **doble producto**.\n\nPor eso $(a+b)^2=a^2+2ab+b^2$. En la figura son los dos rectángulos: si escribes solo $a^2+b^2$, faltan.",
         "steps": {
           "title": "Desarrollamos $(x+3)^2$.",
           "items": [
@@ -4551,11 +4551,11 @@
             },
             {
               "math": "x^2+6x+9",
-              "why": "Calculamos cada término. **El desarrollo termina aquí.**"
+              "why": "Calculamos cada término."
             },
             {
               "math": "x=1:\\quad (1+3)^2=16,\\quad 1+6+9=16\\ \\checkmark",
-              "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $16$."
+              "why": "**Verificación:** con $x=1$, ambas expresiones valen $16$."
             }
           ]
         },
@@ -4569,24 +4569,24 @@
               },
               {
                 "math": "4x^2+12x+9",
-                "why": "$(2x)^2=4x^2$: el cuadrado afecta también al $2$. **El desarrollo termina aquí.**"
+                "why": "$(2x)^2=4x^2$: el cuadrado afecta también al $2$."
               },
               {
                 "math": "x=1:\\quad 5^2=25,\\quad 4+12+9=25\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $25$."
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $25$."
               }
             ]
           },
           {
-            "title": "Desarrollamos $(3a+2b)^2$.",
+            "title": "Desarrollamos $(3x+2y)^2$.",
             "items": [
               {
-                "math": "(3a)^2+2\\cdot3a\\cdot2b+(2b)^2",
-                "why": "Con dos letras: $a$ de la identidad es $3a$ y $b$ es $2b$."
+                "math": "(3x)^2+2\\cdot3x\\cdot2y+(2y)^2",
+                "why": "Con dos letras la identidad es la misma: el primer término es $3x$ y el segundo es $2y$."
               },
               {
-                "math": "9a^2+12ab+4b^2",
-                "why": "El doble producto tiene las dos letras: $2\\cdot3a\\cdot2b=12ab$. **El desarrollo termina aquí.**"
+                "math": "9x^2+12xy+4y^2",
+                "why": "El doble producto tiene las dos letras: $2\\cdot3x\\cdot2y=12xy$."
               }
             ]
           },
@@ -4603,11 +4603,11 @@
               },
               {
                 "math": "x^2+10x+25",
-                "why": "Reducimos. Falta $10x$: por eso $(x+5)^2\\neq x^2+25$. **El desarrollo termina aquí.**"
+                "why": "Reducimos. Falta $10x$: por eso $(x+5)^2\\neq x^2+25$."
               },
               {
                 "math": "x=1:\\quad (1+5)^2=36,\\quad 1+25=26",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=1$ se ve que $x^2+25$ **no** es equivalente: da $26$ y no $36$."
+                "why": "**Verificación:** con $x=1$ se ve que $x^2+25$ **no** es equivalente: da $26$ y no $36$."
               }
             ]
           }
@@ -4672,7 +4672,7 @@
       "group": 1,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "El cuadrado de una diferencia también produce tres términos. Los productos cruzados son negativos y el cuadrado del segundo término es positivo.\n\nLa identidad es $(a-b)^2=a^2-2ab+b^2$. El signo menos afecta al doble producto, no al último cuadrado. Esta fórmula sirve también cuando el primer término es un monomio con coeficiente distinto de uno.",
+      "concept": "Al multiplicar, $(a-b)(a-b)=a^2-ab-ab+b^2$. El último término es positivo, porque $(-b)(-b)=b^2$.\n\nPor eso $(a-b)^2=a^2-2ab+b^2$: respecto del cuadrado de una suma, solo cambia el signo del **doble producto**.",
       "example": "Desarrolla $(3x-2)^2$.\nCuadrados: $(3x)^2=9x^2$ y $(-2)^2=4$.\nDoble producto: $-2(3x)(2)=-12x$.\nResultado: $9x^2-12x+4$. Verifica con $x=1$: $(3-2)^2=1$ y $9-12+4=1$.",
       "media": [],
       "practice": [
@@ -4859,7 +4859,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 4\\right)^{2}=x^{2} - \\square\\,x + 16$",
+          "q": "Completa el número que falta: $\\left(x - 4\\right)^{2}=x^{2} - \\square\\,x + 16$. Escribe solo el número.",
           "answer": "8",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 4=8x$.",
           "level": 1
@@ -4867,7 +4867,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 2\\right)^{2}=x^{2} - \\square\\,x + 4$",
+          "q": "Completa el número que falta: $\\left(x - 2\\right)^{2}=x^{2} - \\square\\,x + 4$. Escribe solo el número.",
           "answer": "4",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 2=4x$.",
           "level": 1
@@ -4875,7 +4875,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 9\\right)^{2}=x^{2} - \\square\\,x + 81$",
+          "q": "Completa el número que falta: $\\left(x - 9\\right)^{2}=x^{2} - \\square\\,x + 81$. Escribe solo el número.",
           "answer": "18",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 9=18x$.",
           "level": 1
@@ -4883,7 +4883,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 5\\right)^{2}=x^{2} - \\square\\,x + 25$",
+          "q": "Completa el número que falta: $\\left(x - 5\\right)^{2}=x^{2} - \\square\\,x + 25$. Escribe solo el número.",
           "answer": "10",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 5=10x$.",
           "level": 1
@@ -4891,7 +4891,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 6\\right)^{2}=x^{2} - \\square\\,x + 36$",
+          "q": "Completa el número que falta: $\\left(x - 6\\right)^{2}=x^{2} - \\square\\,x + 36$. Escribe solo el número.",
           "answer": "12",
           "why": "El término del medio es el doble producto: $2\\cdot x\\cdot 6=12x$.",
           "level": 1
@@ -4899,7 +4899,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 8\\right)^{2}=x^{2} - 16x + \\square$",
+          "q": "Completa el número que falta: $\\left(x - 8\\right)^{2}=x^{2} - 16x + \\square$. Escribe solo el número.",
           "answer": "64",
           "why": "El último término es el cuadrado del segundo: $8^2=64$ (siempre positivo).",
           "level": 1
@@ -4907,7 +4907,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 3\\right)^{2}=x^{2} - 6x + \\square$",
+          "q": "Completa el número que falta: $\\left(x - 3\\right)^{2}=x^{2} - 6x + \\square$. Escribe solo el número.",
           "answer": "9",
           "why": "El último término es el cuadrado del segundo: $3^2=9$ (siempre positivo).",
           "level": 1
@@ -4915,7 +4915,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 7\\right)^{2}=x^{2} - 14x + \\square$",
+          "q": "Completa el número que falta: $\\left(x - 7\\right)^{2}=x^{2} - 14x + \\square$. Escribe solo el número.",
           "answer": "49",
           "why": "El último término es el cuadrado del segundo: $7^2=49$ (siempre positivo).",
           "level": 1
@@ -4923,7 +4923,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 5\\right)^{2}=x^{2} - 10x + \\square$",
+          "q": "Completa el número que falta: $\\left(x - 5\\right)^{2}=x^{2} - 10x + \\square$. Escribe solo el número.",
           "answer": "25",
           "why": "El último término es el cuadrado del segundo: $5^2=25$ (siempre positivo).",
           "level": 1
@@ -4931,7 +4931,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(x - 4\\right)^{2}=x^{2} - 8x + \\square$",
+          "q": "Completa el número que falta: $\\left(x - 4\\right)^{2}=x^{2} - 8x + \\square$. Escribe solo el número.",
           "answer": "16",
           "why": "El último término es el cuadrado del segundo: $4^2=16$ (siempre positivo).",
           "level": 1
@@ -4939,7 +4939,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2x - 2\\right)^{2}=4x^{2} - \\square\\,x + 4$",
+          "q": "Completa el número que falta: $\\left(2x - 2\\right)^{2}=4x^{2} - \\square\\,x + 4$. Escribe solo el número.",
           "answer": "8",
           "why": "Doble producto: $2\\cdot 2x\\cdot 2=8x$.",
           "level": 2
@@ -4947,7 +4947,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(5x - 2\\right)^{2}=25x^{2} - \\square\\,x + 4$",
+          "q": "Completa el número que falta: $\\left(5x - 2\\right)^{2}=25x^{2} - \\square\\,x + 4$. Escribe solo el número.",
           "answer": "20",
           "why": "Doble producto: $2\\cdot 5x\\cdot 2=20x$.",
           "level": 2
@@ -4955,7 +4955,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(4x - 3\\right)^{2}=16x^{2} - \\square\\,x + 9$",
+          "q": "Completa el número que falta: $\\left(4x - 3\\right)^{2}=16x^{2} - \\square\\,x + 9$. Escribe solo el número.",
           "answer": "24",
           "why": "Doble producto: $2\\cdot 4x\\cdot 3=24x$.",
           "level": 2
@@ -4963,7 +4963,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2x - 1\\right)^{2}=4x^{2} - \\square\\,x + 1$",
+          "q": "Completa el número que falta: $\\left(2x - 1\\right)^{2}=4x^{2} - \\square\\,x + 1$. Escribe solo el número.",
           "answer": "4",
           "why": "Doble producto: $2\\cdot 2x\\cdot 1=4x$.",
           "level": 2
@@ -4971,7 +4971,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(4x - 6\\right)^{2}=16x^{2} - \\square\\,x + 36$",
+          "q": "Completa el número que falta: $\\left(4x - 6\\right)^{2}=16x^{2} - \\square\\,x + 36$. Escribe solo el número.",
           "answer": "48",
           "why": "Doble producto: $2\\cdot 4x\\cdot 6=48x$.",
           "level": 2
@@ -5379,7 +5379,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(2a - 3b\\right)^{2}=4a^{2} - \\square\\,ab + 9b^{2}$",
+          "q": "Completa el número que falta: $\\left(2a - 3b\\right)^{2}=4a^{2} - \\square\\,ab + 9b^{2}$. Escribe solo el número.",
           "answer": "12",
           "why": "Doble producto: $2\\cdot 2a\\cdot 3b=12ab$.",
           "level": 3
@@ -5387,7 +5387,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(4a - 3b\\right)^{2}=16a^{2} - \\square\\,ab + 9b^{2}$",
+          "q": "Completa el número que falta: $\\left(4a - 3b\\right)^{2}=16a^{2} - \\square\\,ab + 9b^{2}$. Escribe solo el número.",
           "answer": "24",
           "why": "Doble producto: $2\\cdot 4a\\cdot 3b=24ab$.",
           "level": 3
@@ -5395,7 +5395,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(3a - 2b\\right)^{2}=9a^{2} - \\square\\,ab + 4b^{2}$",
+          "q": "Completa el número que falta: $\\left(3a - 2b\\right)^{2}=9a^{2} - \\square\\,ab + 4b^{2}$. Escribe solo el número.",
           "answer": "12",
           "why": "Doble producto: $2\\cdot 3a\\cdot 2b=12ab$.",
           "level": 3
@@ -5403,7 +5403,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(4a - 2b\\right)^{2}=16a^{2} - \\square\\,ab + 4b^{2}$",
+          "q": "Completa el número que falta: $\\left(4a - 2b\\right)^{2}=16a^{2} - \\square\\,ab + 4b^{2}$. Escribe solo el número.",
           "answer": "16",
           "why": "Doble producto: $2\\cdot 4a\\cdot 2b=16ab$.",
           "level": 3
@@ -5411,7 +5411,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $\\left(5a - 3b\\right)^{2}=25a^{2} - \\square\\,ab + 9b^{2}$",
+          "q": "Completa el número que falta: $\\left(5a - 3b\\right)^{2}=25a^{2} - \\square\\,ab + 9b^{2}$. Escribe solo el número.",
           "answer": "30",
           "why": "Doble producto: $2\\cdot 5a\\cdot 3b=30ab$.",
           "level": 3
@@ -5696,7 +5696,7 @@
       "example4": "Desarrolla $\\left(\\frac{5 x}{2} - 27 y\\right)^{2}$.\n\nResultado: $\\frac{25 x^{2}}{4} - 135 x y + 729 y^{2}$.\nUsa el cuadrado del primero, menos el doble producto, más el cuadrado del segundo: $\\frac{25 x^{2}}{4} - 135 x y + 729 y^{2}$.",
       "learn": {
         "goal": "Al terminar podrás desarrollar el **cuadrado de una diferencia** con $(a-b)^2=a^2-2ab+b^2$, cuidando que solo el doble producto lleva signo menos.",
-        "idea": "El cuadrado de una diferencia también produce tres términos. Los productos cruzados son negativos y el cuadrado del segundo término es positivo.\n\nLa identidad es $(a-b)^2=a^2-2ab+b^2$. El signo menos afecta al doble producto, no al último cuadrado. Esta fórmula sirve también cuando el primer término es un monomio con coeficiente distinto de uno.",
+        "idea": "Al multiplicar, $(a-b)(a-b)=a^2-ab-ab+b^2$. El último término es positivo, porque $(-b)(-b)=b^2$.\n\nPor eso $(a-b)^2=a^2-2ab+b^2$: respecto del cuadrado de una suma, solo cambia el signo del **doble producto**.",
         "steps": {
           "title": "Desarrollamos $(x-4)^2$.",
           "items": [
@@ -5710,11 +5710,11 @@
             },
             {
               "math": "x^2-8x+16",
-              "why": "El último término es positivo: $4^2=16$. **El desarrollo termina aquí.**"
+              "why": "El último término es positivo: $4^2=16$."
             },
             {
               "math": "x=1:\\quad (1-4)^2=9,\\quad 1-8+16=9\\ \\checkmark",
-              "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $9$."
+              "why": "**Verificación:** con $x=1$, ambas expresiones valen $9$."
             }
           ]
         },
@@ -5728,11 +5728,11 @@
               },
               {
                 "math": "9x^2-12x+4",
-                "why": "Calculamos cada término. **El desarrollo termina aquí.**"
+                "why": "Calculamos cada término."
               },
               {
                 "math": "x=1:\\quad (3-2)^2=1,\\quad 9-12+4=1\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $1$."
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $1$."
               }
             ]
           },
@@ -5745,7 +5745,7 @@
               },
               {
                 "math": "25-20y+4y^2",
-                "why": "Calculamos cada término. También puede escribirse $4y^2-20y+25$. **El desarrollo termina aquí.**"
+                "why": "Calculamos cada término. También puede escribirse $4y^2-20y+25$."
               }
             ]
           },
@@ -5758,11 +5758,11 @@
               },
               {
                 "math": "\\tfrac{x^2}{4}-x+1",
-                "why": "$\\left(\\tfrac{x}{2}\\right)^2=\\tfrac{x^2}{4}$ y $2\\cdot\\tfrac{x}{2}=x$. **El desarrollo termina aquí.**"
+                "why": "$\\left(\\tfrac{x}{2}\\right)^2=\\tfrac{x^2}{4}$ y $2\\cdot\\tfrac{x}{2}=x$."
               },
               {
                 "math": "x=2:\\quad (1-1)^2=0,\\quad 1-2+1=0\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=2$, ambas expresiones valen $0$."
+                "why": "**Verificación:** con $x=2$, ambas expresiones valen $0$."
               }
             ]
           }
@@ -5819,7 +5819,7 @@
       "group": 1,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Una suma por una diferencia tiene los mismos dos términos y signos opuestos entre ellos: $(a+b)(a-b)$. Al desarrollar, $-ab$ y $ab$ se cancelan.\n\nEl resultado es una diferencia de cuadrados: $(a+b)(a-b)=a^2-b^2$. No es el cuadrado de una diferencia. Identifica primero los dos términos completos antes de elevarlos al cuadrado.",
+      "concept": "Multiplicamos la suma de dos términos por su diferencia: $(a+b)(a-b)=a^2-ab+ab-b^2$. Los productos cruzados son opuestos y **se cancelan**. Queda $a^2-b^2$.\n\nNo lo confundas con $(a-b)^2$: ahí los productos cruzados no se cancelan y quedan tres términos.",
       "example": "Desarrolla $(2x+5)(2x-5)$.\nLos productos cruzados son $-10x$ y $10x$, cuya suma es cero.\nQueda $(2x)^2-5^2=4x^2-25$.\nVerifica con $x=3$: $(11)(1)=11$, y $36-25=11$.",
       "media": [],
       "practice": [
@@ -6006,7 +6006,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(x + 2)(x - 2)=x^{2} - \\square$",
+          "q": "Completa el número que falta: $(x + 2)(x - 2)=x^{2} - \\square$. Escribe solo el número.",
           "answer": "4",
           "why": "El segundo cuadrado: $2^2=4$.",
           "level": 1
@@ -6014,7 +6014,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(x + 11)(x - 11)=x^{2} - \\square$",
+          "q": "Completa el número que falta: $(x + 11)(x - 11)=x^{2} - \\square$. Escribe solo el número.",
           "answer": "121",
           "why": "El segundo cuadrado: $11^2=121$.",
           "level": 1
@@ -6022,7 +6022,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(x + 7)(x - 7)=x^{2} - \\square$",
+          "q": "Completa el número que falta: $(x + 7)(x - 7)=x^{2} - \\square$. Escribe solo el número.",
           "answer": "49",
           "why": "El segundo cuadrado: $7^2=49$.",
           "level": 1
@@ -6030,7 +6030,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(x + 4)(x - 4)=x^{2} - \\square$",
+          "q": "Completa el número que falta: $(x + 4)(x - 4)=x^{2} - \\square$. Escribe solo el número.",
           "answer": "16",
           "why": "El segundo cuadrado: $4^2=16$.",
           "level": 1
@@ -6038,7 +6038,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(x + 10)(x - 10)=x^{2} - \\square$",
+          "q": "Completa el número que falta: $(x + 10)(x - 10)=x^{2} - \\square$. Escribe solo el número.",
           "answer": "100",
           "why": "El segundo cuadrado: $10^2=100$.",
           "level": 1
@@ -6046,7 +6046,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(y + \\square)(y - \\square)=y^{2} - 9$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $(y + \\square)(y - \\square)=y^{2} - 9$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "3",
           "why": "Buscamos un número cuyo cuadrado sea $9$: es $3$.",
           "level": 1
@@ -6054,7 +6054,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(y + \\square)(y - \\square)=y^{2} - 49$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $(y + \\square)(y - \\square)=y^{2} - 49$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "7",
           "why": "Buscamos un número cuyo cuadrado sea $49$: es $7$.",
           "level": 1
@@ -6062,7 +6062,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(a + \\square)(a - \\square)=a^{2} - 49$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $(a + \\square)(a - \\square)=a^{2} - 49$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "7",
           "why": "Buscamos un número cuyo cuadrado sea $49$: es $7$.",
           "level": 1
@@ -6070,7 +6070,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(y + \\square)(y - \\square)=y^{2} - 121$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $(y + \\square)(y - \\square)=y^{2} - 121$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "11",
           "why": "Buscamos un número cuyo cuadrado sea $121$: es $11$.",
           "level": 1
@@ -6078,7 +6078,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(x + \\square)(x - \\square)=x^{2} - 9$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $(x + \\square)(x - \\square)=x^{2} - 9$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "3",
           "why": "Buscamos un número cuyo cuadrado sea $9$: es $3$.",
           "level": 1
@@ -6086,7 +6086,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(5x + 2)(5x - 2)=\\square\\,x^{2} - 4$",
+          "q": "Completa el número que falta: $(5x + 2)(5x - 2)=\\square\\,x^{2} - 4$. Escribe solo el número.",
           "answer": "25",
           "why": "El primer cuadrado es $(5x)^2=25x^2$.",
           "level": 2
@@ -6094,7 +6094,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(2x + 5)(2x - 5)=\\square\\,x^{2} - 25$",
+          "q": "Completa el número que falta: $(2x + 5)(2x - 5)=\\square\\,x^{2} - 25$. Escribe solo el número.",
           "answer": "4",
           "why": "El primer cuadrado es $(2x)^2=4x^2$.",
           "level": 2
@@ -6102,7 +6102,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(2x + 6)(2x - 6)=\\square\\,x^{2} - 36$",
+          "q": "Completa el número que falta: $(2x + 6)(2x - 6)=\\square\\,x^{2} - 36$. Escribe solo el número.",
           "answer": "4",
           "why": "El primer cuadrado es $(2x)^2=4x^2$.",
           "level": 2
@@ -6110,7 +6110,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(5x + 4)(5x - 4)=\\square\\,x^{2} - 16$",
+          "q": "Completa el número que falta: $(5x + 4)(5x - 4)=\\square\\,x^{2} - 16$. Escribe solo el número.",
           "answer": "25",
           "why": "El primer cuadrado es $(5x)^2=25x^2$.",
           "level": 2
@@ -6118,7 +6118,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(2x + 7)(2x - 7)=\\square\\,x^{2} - 49$",
+          "q": "Completa el número que falta: $(2x + 7)(2x - 7)=\\square\\,x^{2} - 49$. Escribe solo el número.",
           "answer": "4",
           "why": "El primer cuadrado es $(2x)^2=4x^2$.",
           "level": 2
@@ -6526,7 +6526,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(4a + 5b)(4a - 5b)=16a^{2} - \\square\\,b^{2}$",
+          "q": "Completa el número que falta: $(4a + 5b)(4a - 5b)=16a^{2} - \\square\\,b^{2}$. Escribe solo el número.",
           "answer": "25",
           "why": "$(5b)^2=25b^2$.",
           "level": 3
@@ -6534,7 +6534,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(5a + 4b)(5a - 4b)=25a^{2} - \\square\\,b^{2}$",
+          "q": "Completa el número que falta: $(5a + 4b)(5a - 4b)=25a^{2} - \\square\\,b^{2}$. Escribe solo el número.",
           "answer": "16",
           "why": "$(4b)^2=16b^2$.",
           "level": 3
@@ -6542,7 +6542,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(5a + 2b)(5a - 2b)=25a^{2} - \\square\\,b^{2}$",
+          "q": "Completa el número que falta: $(5a + 2b)(5a - 2b)=25a^{2} - \\square\\,b^{2}$. Escribe solo el número.",
           "answer": "4",
           "why": "$(2b)^2=4b^2$.",
           "level": 3
@@ -6550,7 +6550,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(2a + 3b)(2a - 3b)=4a^{2} - \\square\\,b^{2}$",
+          "q": "Completa el número que falta: $(2a + 3b)(2a - 3b)=4a^{2} - \\square\\,b^{2}$. Escribe solo el número.",
           "answer": "9",
           "why": "$(3b)^2=9b^2$.",
           "level": 3
@@ -6558,7 +6558,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $(2a + 4b)(2a - 4b)=4a^{2} - \\square\\,b^{2}$",
+          "q": "Completa el número que falta: $(2a + 4b)(2a - 4b)=4a^{2} - \\square\\,b^{2}$. Escribe solo el número.",
           "answer": "16",
           "why": "$(4b)^2=16b^2$.",
           "level": 3
@@ -6813,7 +6813,7 @@
       "example4": "Desarrolla $\\left(3 x - 13 y\\right) \\left(3 x + 13 y\\right)$.\n\nResultado: $9 x^{2} - 169 y^{2}$.\nLos productos cruzados se cancelan; queda la diferencia de cuadrados: $9 x^{2} - 169 y^{2}$.",
       "learn": {
         "goal": "Al terminar podrás reconocer una **suma por diferencia** $(a+b)(a-b)$ y escribirla directamente como $a^2-b^2$.",
-        "idea": "Una suma por una diferencia tiene los mismos dos términos y signos opuestos entre ellos: $(a+b)(a-b)$. Al desarrollar, $-ab$ y $ab$ se cancelan.\n\nEl resultado es una diferencia de cuadrados: $(a+b)(a-b)=a^2-b^2$. No es el cuadrado de una diferencia. Identifica primero los dos términos completos antes de elevarlos al cuadrado.",
+        "idea": "Multiplicamos la suma de dos términos por su diferencia: $(a+b)(a-b)=a^2-ab+ab-b^2$. Los productos cruzados son opuestos y **se cancelan**. Queda $a^2-b^2$.\n\nNo lo confundas con $(a-b)^2$: ahí los productos cruzados no se cancelan y quedan tres términos.",
         "steps": {
           "title": "Desarrollamos $(x+5)(x-5)$ con la distributiva.",
           "items": [
@@ -6823,7 +6823,7 @@
             },
             {
               "math": "x^2-25",
-              "why": "Los productos cruzados son opuestos y **se cancelan**. **El desarrollo termina aquí.**",
+              "why": "Los productos cruzados son opuestos y **se cancelan**.",
               "side": {
                 "title": "Identidad",
                 "math": "(a+b)(a-b)=a^2-b^2"
@@ -6831,7 +6831,7 @@
             },
             {
               "math": "x=6:\\quad 11\\cdot1=11,\\quad 36-25=11\\ \\checkmark",
-              "why": "**Verificación** (no forma parte del desarrollo): con $x=6$, ambas expresiones valen $11$."
+              "why": "**Verificación:** con $x=6$, ambas expresiones valen $11$."
             }
           ]
         },
@@ -6845,24 +6845,24 @@
               },
               {
                 "math": "4x^2-25",
-                "why": "Calculamos los cuadrados. **El desarrollo termina aquí.**"
+                "why": "Calculamos los cuadrados."
               },
               {
                 "math": "x=3:\\quad 11\\cdot1=11,\\quad 36-25=11\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=3$, ambas expresiones valen $11$."
+                "why": "**Verificación:** con $x=3$, ambas expresiones valen $11$."
               }
             ]
           },
           {
-            "title": "Desarrollamos $(3a-2b)(3a+2b)$.",
+            "title": "Desarrollamos $(3x-2y)(3x+2y)$.",
             "items": [
               {
-                "math": "(3a)^2-(2b)^2",
-                "why": "El orden de los factores no importa: siguen siendo los mismos términos con signos distintos."
+                "math": "(3x)^2-(2y)^2",
+                "why": "Son los mismos dos términos, $3x$ y $2y$, una vez restados y otra sumados. El orden de los factores no importa."
               },
               {
-                "math": "9a^2-4b^2",
-                "why": "Calculamos los cuadrados. **El desarrollo termina aquí.**"
+                "math": "9x^2-4y^2",
+                "why": "Calculamos los cuadrados."
               }
             ]
           },
@@ -6875,11 +6875,11 @@
               },
               {
                 "math": "x^4-9",
-                "why": "El cuadrado de $x^2$ es $x^4$. **El desarrollo termina aquí.**"
+                "why": "El cuadrado de $x^2$ es $x^4$."
               },
               {
                 "math": "x=2:\\quad 7\\cdot1=7,\\quad 16-9=7\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=2$, ambas expresiones valen $7$."
+                "why": "**Verificación:** con $x=2$, ambas expresiones valen $7$."
               }
             ]
           }
@@ -6935,7 +6935,7 @@
       "group": 1,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "En $(x+a)(x+b)$, ambos binomios comparten el término $x$. La distributiva da $x^2+ax+bx+ab$.\n\nAl reducir se obtiene $(x+a)(x+b)=x^2+(a+b)x+ab$. Para el coeficiente lineal suma $a$ y $b$; para el término independiente multiplícalos. Conserva sus signos en ambas operaciones.",
+      "concept": "Los dos binomios comparten el término $x$. Al distribuir, $(x+a)(x+b)=x^2+bx+ax+ab$, y los términos con $x$ se juntan: $x^2+(a+b)x+ab$.\n\nEl coeficiente de $x$ es la **suma** de las constantes y el término independiente es su **producto**, siempre con sus signos.",
       "example": "Desarrolla $(x-2)(x+5)$.\nLa suma de las constantes es $-2+5=3$ y su producto es $(-2)(5)=-10$.\nResultado: $x^2+3x-10$.\nVerifica con $x=4$: $(2)(9)=18$, y $16+12-10=18$.",
       "media": [],
       "practice": [
@@ -6948,7 +6948,7 @@
             "$t^{2} + 8$"
           ],
           "correct": 1,
-          "why": "Coeficiente de $t$: la **suma** $(2)+(4)=6$. Término independiente: el **producto** $(2)(4)=8$. Resultado $t^{2} + 6t + 8$.",
+          "why": "Coeficiente de $t$: la **suma** $2+4=6$. Término independiente: el **producto** $2\\cdot 4=8$. Resultado $t^{2} + 6t + 8$.",
           "level": 1,
           "fb": [
             "Se intercambiaron: la suma va con $t$ y el producto es el término independiente.",
@@ -6966,7 +6966,7 @@
             "$m^{2} + 10m - 24$"
           ],
           "correct": 1,
-          "why": "Coeficiente de $m$: la **suma** $(4)+(6)=10$. Término independiente: el **producto** $(4)(6)=24$. Resultado $m^{2} + 10m + 24$.",
+          "why": "Coeficiente de $m$: la **suma** $4+6=10$. Término independiente: el **producto** $4\\cdot 6=24$. Resultado $m^{2} + 10m + 24$.",
           "level": 1,
           "fb": [
             "Falta el término con $m$: la suma de las constantes.",
@@ -6984,7 +6984,7 @@
             "$y^{2} + 15y + 54$"
           ],
           "correct": 3,
-          "why": "Coeficiente de $y$: la **suma** $(6)+(9)=15$. Término independiente: el **producto** $(6)(9)=54$. Resultado $y^{2} + 15y + 54$.",
+          "why": "Coeficiente de $y$: la **suma** $6+9=15$. Término independiente: el **producto** $6\\cdot 9=54$. Resultado $y^{2} + 15y + 54$.",
           "level": 1,
           "fb": [
             "Revisa los signos de la suma y del producto.",
@@ -7002,7 +7002,7 @@
             "$a^{2} + 9a + 8$"
           ],
           "correct": 3,
-          "why": "Coeficiente de $a$: la **suma** $(1)+(8)=9$. Término independiente: el **producto** $(1)(8)=8$. Resultado $a^{2} + 9a + 8$.",
+          "why": "Coeficiente de $a$: la **suma** $1+8=9$. Término independiente: el **producto** $1\\cdot 8=8$. Resultado $a^{2} + 9a + 8$.",
           "level": 1,
           "fb": [
             "Revisa los signos de la suma y del producto.",
@@ -7020,7 +7020,7 @@
             "$x^{2} + 11x + 24$"
           ],
           "correct": 3,
-          "why": "Coeficiente de $x$: la **suma** $(3)+(8)=11$. Término independiente: el **producto** $(3)(8)=24$. Resultado $x^{2} + 11x + 24$.",
+          "why": "Coeficiente de $x$: la **suma** $3+8=11$. Término independiente: el **producto** $3\\cdot 8=24$. Resultado $x^{2} + 11x + 24$.",
           "level": 1,
           "fb": [
             "Falta el término con $x$: la suma de las constantes.",
@@ -7038,7 +7038,7 @@
             "$t^{2} + 54t + 15$"
           ],
           "correct": 0,
-          "why": "Coeficiente de $t$: la **suma** $(6)+(9)=15$. Término independiente: el **producto** $(6)(9)=54$. Resultado $t^{2} + 15t + 54$.",
+          "why": "Coeficiente de $t$: la **suma** $6+9=15$. Término independiente: el **producto** $6\\cdot 9=54$. Resultado $t^{2} + 15t + 54$.",
           "level": 1,
           "fb": [
             "",
@@ -7124,7 +7124,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 8\\right)\\left(x + 9\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "17",
-          "why": "Es la suma de las constantes: $(8)+(9)=17$.",
+          "why": "Es la suma de las constantes: $8+9=17$.",
           "level": 1
         },
         {
@@ -7132,7 +7132,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 8\\right)\\left(x + 4\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "12",
-          "why": "Es la suma de las constantes: $(8)+(4)=12$.",
+          "why": "Es la suma de las constantes: $8+4=12$.",
           "level": 1
         },
         {
@@ -7140,7 +7140,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 8\\right)\\left(x + 5\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "13",
-          "why": "Es la suma de las constantes: $(8)+(5)=13$.",
+          "why": "Es la suma de las constantes: $8+5=13$.",
           "level": 1
         },
         {
@@ -7148,7 +7148,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 1\\right)\\left(x + 9\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "10",
-          "why": "Es la suma de las constantes: $(1)+(9)=10$.",
+          "why": "Es la suma de las constantes: $1+9=10$.",
           "level": 1
         },
         {
@@ -7156,7 +7156,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 4\\right)\\left(x + 3\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "7",
-          "why": "Es la suma de las constantes: $(4)+(3)=7$.",
+          "why": "Es la suma de las constantes: $4+3=7$.",
           "level": 1
         },
         {
@@ -7164,7 +7164,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 4\\right)\\left(x + 8\\right)$, ¿cuál es el término independiente? Escribe solo el número, con su signo.",
           "answer": "32",
-          "why": "Es el producto de las constantes: $(4)\\cdot(8)=32$.",
+          "why": "Es el producto de las constantes: $4\\cdot(8)=32$.",
           "level": 1
         },
         {
@@ -7172,7 +7172,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 6\\right)\\left(x + 9\\right)$, ¿cuál es el término independiente? Escribe solo el número, con su signo.",
           "answer": "54",
-          "why": "Es el producto de las constantes: $(6)\\cdot(9)=54$.",
+          "why": "Es el producto de las constantes: $6\\cdot(9)=54$.",
           "level": 1
         },
         {
@@ -7180,7 +7180,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 2\\right)\\left(x + 6\\right)$, ¿cuál es el término independiente? Escribe solo el número, con su signo.",
           "answer": "12",
-          "why": "Es el producto de las constantes: $(2)\\cdot(6)=12$.",
+          "why": "Es el producto de las constantes: $2\\cdot(6)=12$.",
           "level": 1
         },
         {
@@ -7188,7 +7188,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 5\\right)\\left(x + 7\\right)$, ¿cuál es el término independiente? Escribe solo el número, con su signo.",
           "answer": "35",
-          "why": "Es el producto de las constantes: $(5)\\cdot(7)=35$.",
+          "why": "Es el producto de las constantes: $5\\cdot(7)=35$.",
           "level": 1
         },
         {
@@ -7196,7 +7196,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 5\\right)\\left(x + 3\\right)$, ¿cuál es el término independiente? Escribe solo el número, con su signo.",
           "answer": "15",
-          "why": "Es el producto de las constantes: $(5)\\cdot(3)=15$.",
+          "why": "Es el producto de las constantes: $5\\cdot(3)=15$.",
           "level": 1
         },
         {
@@ -7204,7 +7204,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 2\\right)\\left(x - 4\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "-2",
-          "why": "Es la suma de las constantes: $(2)+(-4)=-2$.",
+          "why": "Es la suma de las constantes: $2+(-4)=-2$.",
           "level": 2
         },
         {
@@ -7212,7 +7212,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x + 9\\right)\\left(x - 4\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "5",
-          "why": "Es la suma de las constantes: $(9)+(-4)=5$.",
+          "why": "Es la suma de las constantes: $9+(-4)=5$.",
           "level": 2
         },
         {
@@ -7220,7 +7220,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x - 7\\right)\\left(x + 2\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "-5",
-          "why": "Es la suma de las constantes: $(-7)+(2)=-5$.",
+          "why": "Es la suma de las constantes: $(-7)+2=-5$.",
           "level": 2
         },
         {
@@ -7228,7 +7228,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x - 4\\right)\\left(x + 6\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "2",
-          "why": "Es la suma de las constantes: $(-4)+(6)=2$.",
+          "why": "Es la suma de las constantes: $(-4)+6=2$.",
           "level": 2
         },
         {
@@ -7236,7 +7236,7 @@
           "kind": "number",
           "q": "Al desarrollar $\\left(x - 5\\right)\\left(x + 8\\right)$, ¿cuál es el coeficiente de $x$? Escribe solo el número.",
           "answer": "3",
-          "why": "Es la suma de las constantes: $(-5)+(8)=3$.",
+          "why": "Es la suma de las constantes: $(-5)+8=3$.",
           "level": 2
         },
         {
@@ -7248,7 +7248,7 @@
             "$x^{2} - x - 20$"
           ],
           "correct": 3,
-          "why": "Coeficiente de $x$: la **suma** $(-5)+(4)=-1$. Término independiente: el **producto** $(-5)(4)=-20$. Resultado $x^{2} - x - 20$.",
+          "why": "Coeficiente de $x$: la **suma** $(-5)+4=-1$. Término independiente: el **producto** $(-5)\\cdot 4=-20$. Resultado $x^{2} - x - 20$.",
           "level": 2,
           "fb": [
             "Revisa los signos de la suma y del producto.",
@@ -7266,7 +7266,7 @@
             "$y^{2} - 8y - 9$"
           ],
           "correct": 0,
-          "why": "Coeficiente de $y$: la **suma** $(-1)+(9)=8$. Término independiente: el **producto** $(-1)(9)=-9$. Resultado $y^{2} + 8y - 9$.",
+          "why": "Coeficiente de $y$: la **suma** $(-1)+9=8$. Término independiente: el **producto** $(-1)\\cdot 9=-9$. Resultado $y^{2} + 8y - 9$.",
           "level": 2,
           "fb": [
             "",
@@ -7284,7 +7284,7 @@
             "$a^{2} + 28$"
           ],
           "correct": 1,
-          "why": "Coeficiente de $a$: la **suma** $(-4)+(-7)=-11$. Término independiente: el **producto** $(-4)(-7)=28$. Resultado $a^{2} - 11a + 28$.",
+          "why": "Coeficiente de $a$: la **suma** $(-4)+(-7)=-11$. Término independiente: el **producto** $(-4)\\cdot (-7)=28$. Resultado $a^{2} - 11a + 28$.",
           "level": 2,
           "fb": [
             "Revisa los signos de la suma y del producto.",
@@ -7302,7 +7302,7 @@
             "$a^{2} + 5a - 6$"
           ],
           "correct": 2,
-          "why": "Coeficiente de $a$: la **suma** $(-6)+(1)=-5$. Término independiente: el **producto** $(-6)(1)=-6$. Resultado $a^{2} - 5a - 6$.",
+          "why": "Coeficiente de $a$: la **suma** $(-6)+1=-5$. Término independiente: el **producto** $(-6)\\cdot 1=-6$. Resultado $a^{2} - 5a - 6$.",
           "level": 2,
           "fb": [
             "Falta el término con $a$: la suma de las constantes.",
@@ -7320,7 +7320,7 @@
             "$x^{2} + 4x - 12$"
           ],
           "correct": 3,
-          "why": "Coeficiente de $x$: la **suma** $(6)+(-2)=4$. Término independiente: el **producto** $(6)(-2)=-12$. Resultado $x^{2} + 4x - 12$.",
+          "why": "Coeficiente de $x$: la **suma** $6+(-2)=4$. Término independiente: el **producto** $6\\cdot (-2)=-12$. Resultado $x^{2} + 4x - 12$.",
           "level": 2,
           "fb": [
             "Revisa los signos de la suma y del producto.",
@@ -7338,7 +7338,7 @@
             "$a^{2} + 2a - 8$"
           ],
           "correct": 3,
-          "why": "Coeficiente de $a$: la **suma** $(4)+(-2)=2$. Término independiente: el **producto** $(4)(-2)=-8$. Resultado $a^{2} + 2a - 8$.",
+          "why": "Coeficiente de $a$: la **suma** $4+(-2)=2$. Término independiente: el **producto** $4\\cdot (-2)=-8$. Resultado $a^{2} + 2a - 8$.",
           "level": 2,
           "fb": [
             "Falta el término con $a$: la suma de las constantes.",
@@ -7356,7 +7356,7 @@
             "$y^{2} - 40$"
           ],
           "correct": 2,
-          "why": "Coeficiente de $y$: la **suma** $(8)+(-5)=3$. Término independiente: el **producto** $(8)(-5)=-40$. Resultado $y^{2} + 3y - 40$.",
+          "why": "Coeficiente de $y$: la **suma** $8+(-5)=3$. Término independiente: el **producto** $8\\cdot (-5)=-40$. Resultado $y^{2} + 3y - 40$.",
           "level": 2,
           "fb": [
             "Revisa los signos de la suma y del producto.",
@@ -7374,7 +7374,7 @@
             "$m^{2} + 2m - 8$"
           ],
           "correct": 1,
-          "why": "Coeficiente de $m$: la **suma** $(2)+(-4)=-2$. Término independiente: el **producto** $(2)(-4)=-8$. Resultado $m^{2} - 2m - 8$.",
+          "why": "Coeficiente de $m$: la **suma** $2+(-4)=-2$. Término independiente: el **producto** $2\\cdot (-4)=-8$. Resultado $m^{2} - 2m - 8$.",
           "level": 2,
           "fb": [
             "Se intercambiaron: la suma va con $m$ y el producto es el término independiente.",
@@ -7392,7 +7392,7 @@
             "$y^{2} - 12y - 35$"
           ],
           "correct": 2,
-          "why": "Coeficiente de $y$: la **suma** $(-7)+(-5)=-12$. Término independiente: el **producto** $(-7)(-5)=35$. Resultado $y^{2} - 12y + 35$.",
+          "why": "Coeficiente de $y$: la **suma** $(-7)+(-5)=-12$. Término independiente: el **producto** $(-7)\\cdot (-5)=35$. Resultado $y^{2} - 12y + 35$.",
           "level": 2,
           "fb": [
             "Falta el término con $y$: la suma de las constantes.",
@@ -7410,7 +7410,7 @@
             "$y^{2} - 56y + 1$"
           ],
           "correct": 0,
-          "why": "Coeficiente de $y$: la **suma** $(8)+(-7)=1$. Término independiente: el **producto** $(8)(-7)=-56$. Resultado $y^{2} + y - 56$.",
+          "why": "Coeficiente de $y$: la **suma** $8+(-7)=1$. Término independiente: el **producto** $8\\cdot (-7)=-56$. Resultado $y^{2} + y - 56$.",
           "level": 2,
           "fb": [
             "",
@@ -7462,7 +7462,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $\\left(x - 3\\right)\\left(x + \\square\\right)=x^{2} - 6x + 9$",
+          "q": "Completa el número que falta: $\\left(x - 3\\right)\\left(x + \\square\\right)=x^{2} - 6x + 9$. Escribe solo el número, con su signo.",
           "answer": "-3",
           "why": "El número buscado multiplicado por $-3$ da $9$ y sumado con $-3$ da $-6$: es $-3$.",
           "level": 3
@@ -7470,7 +7470,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $\\left(x - 8\\right)\\left(x + \\square\\right)=x^{2} - 15x + 56$",
+          "q": "Completa el número que falta: $\\left(x - 8\\right)\\left(x + \\square\\right)=x^{2} - 15x + 56$. Escribe solo el número, con su signo.",
           "answer": "-7",
           "why": "El número buscado multiplicado por $-8$ da $56$ y sumado con $-8$ da $-15$: es $-7$.",
           "level": 3
@@ -7478,7 +7478,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $\\left(x - 1\\right)\\left(x + \\square\\right)=x^{2} - 6x + 5$",
+          "q": "Completa el número que falta: $\\left(x - 1\\right)\\left(x + \\square\\right)=x^{2} - 6x + 5$. Escribe solo el número, con su signo.",
           "answer": "-5",
           "why": "El número buscado multiplicado por $-1$ da $5$ y sumado con $-1$ da $-6$: es $-5$.",
           "level": 3
@@ -7486,7 +7486,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $\\left(x + 7\\right)\\left(x + \\square\\right)=x^{2} + 4x - 21$",
+          "q": "Completa el número que falta: $\\left(x + 7\\right)\\left(x + \\square\\right)=x^{2} + 4x - 21$. Escribe solo el número, con su signo.",
           "answer": "-3",
           "why": "El número buscado multiplicado por $7$ da $-21$ y sumado con $7$ da $4$: es $-3$.",
           "level": 3
@@ -7494,7 +7494,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $\\left(x - 5\\right)\\left(x + \\square\\right)=x^{2} - 10x + 25$",
+          "q": "Completa el número que falta: $\\left(x - 5\\right)\\left(x + \\square\\right)=x^{2} - 10x + 25$. Escribe solo el número, con su signo.",
           "answer": "-5",
           "why": "El número buscado multiplicado por $-5$ da $25$ y sumado con $-5$ da $-10$: es $-5$.",
           "level": 3
@@ -7562,7 +7562,7 @@
             "$x^{2} + x - 30$"
           ],
           "correct": 2,
-          "why": "El término común es $x^2$: $(x^2)^2=x^4$, suma $(-5)+(6)=1$ y producto $-30$.",
+          "why": "El término común es $x^2$: $(x^2)^2=x^4$, suma $(-5)+6=1$ y producto $-30$.",
           "level": 3,
           "fb": [
             "Falta el término del medio: la suma de los números por $x^{2}$.",
@@ -7580,7 +7580,7 @@
             "$x^{2} + x - 6$"
           ],
           "correct": 2,
-          "why": "El término común es $x^2$: $(x^2)^2=x^4$, suma $(-2)+(3)=1$ y producto $-6$.",
+          "why": "El término común es $x^2$: $(x^2)^2=x^4$, suma $(-2)+3=1$ y producto $-6$.",
           "level": 3,
           "fb": [
             "Falta el término del medio: la suma de los números por $x^{2}$.",
@@ -7730,7 +7730,7 @@
       },
       "checks": [
         {
-          "q": "Un rectángulo de lados $x-2$ y $x+3$ (en cm) representa una pantalla. ¿Qué expresión da su área?",
+          "q": "Una pantalla rectangular mide $x-2$ cm de alto y $x+3$ cm de ancho. ¿Qué expresión da su área?",
           "options": [
             "$x^{2} + 5x - 6$",
             "$x^{2} + x - 6$",
@@ -7778,7 +7778,7 @@
           ]
         },
         {
-          "q": "Un rectángulo de lados $x-4$ y $x+1$ (en cm) representa una pantalla. ¿Qué expresión da su área?",
+          "q": "Una pantalla rectangular mide $x-4$ cm de alto y $x+1$ cm de ancho. ¿Qué expresión da su área?",
           "options": [
             "$x^{2} - 4$",
             "$x^{2} + 5x - 4$",
@@ -7819,7 +7819,7 @@
           ]
         },
         {
-          "q": "Un rectángulo de lados $x-2$ y $x+1$ (en cm) representa una pantalla. ¿Qué expresión da su área?",
+          "q": "Una pantalla rectangular mide $x-2$ cm de alto y $x+1$ cm de ancho. ¿Qué expresión da su área?",
           "options": [
             "$x^{2} - 2$",
             "$x^{2} - x + 2$",
@@ -7836,7 +7836,7 @@
           ]
         },
         {
-          "q": "Un rectángulo de lados $x-3$ y $x+1$ (en cm) representa una pantalla. ¿Qué expresión da su área?",
+          "q": "Una pantalla rectangular mide $x-3$ cm de alto y $x+1$ cm de ancho. ¿Qué expresión da su área?",
           "options": [
             "$x^{2} - 2x - 3$",
             "$x^{2} - 3$",
@@ -7969,7 +7969,7 @@
       "example4": "Desarrolla $\\left(3 x + 4\\right) \\left(3 x + 14\\right)$.\n\nResultado: $9 x^{2} + 54 x + 56$.\nSuma los términos no comunes y calcula su producto: $18$ y $56$. Al multiplicar y reducir queda $9 x^{2} + 54 x + 56$.",
       "learn": {
         "goal": "Al terminar podrás desarrollar productos de la forma $(x+a)(x+b)$ **sumando** y **multiplicando** las constantes, con sus signos.",
-        "idea": "En $(x+a)(x+b)$, ambos binomios comparten el término $x$. La distributiva da $x^2+ax+bx+ab$.\n\nAl reducir se obtiene $(x+a)(x+b)=x^2+(a+b)x+ab$. Para el coeficiente lineal suma $a$ y $b$; para el término independiente multiplícalos. Conserva sus signos en ambas operaciones.",
+        "idea": "Los dos binomios comparten el término $x$. Al distribuir, $(x+a)(x+b)=x^2+bx+ax+ab$, y los términos con $x$ se juntan: $x^2+(a+b)x+ab$.\n\nEl coeficiente de $x$ es la **suma** de las constantes y el término independiente es su **producto**, siempre con sus signos.",
         "steps": {
           "title": "Desarrollamos $(x+2)(x+5)$.",
           "items": [
@@ -7979,7 +7979,7 @@
             },
             {
               "math": "x^2+7x+10",
-              "why": "El coeficiente de $x$ es la **suma** $2+5$ y el término independiente es el **producto** $2\\cdot5$. **El desarrollo termina aquí.**",
+              "why": "El coeficiente de $x$ es la **suma** $2+5$ y el término independiente es el **producto** $2\\cdot5$.",
               "side": {
                 "title": "Identidad",
                 "math": "(x+a)(x+b)=x^2+(a+b)x+ab"
@@ -7987,7 +7987,7 @@
             },
             {
               "math": "x=1:\\quad 3\\cdot6=18,\\quad 1+7+10=18\\ \\checkmark",
-              "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $18$."
+              "why": "**Verificación:** con $x=1$, ambas expresiones valen $18$."
             }
           ]
         },
@@ -8001,11 +8001,11 @@
               },
               {
                 "math": "x^2+3x-10",
-                "why": "Suma $3$ y producto $-10$. **El desarrollo termina aquí.**"
+                "why": "Suma $3$ y producto $-10$."
               },
               {
                 "math": "x=4:\\quad 2\\cdot9=18,\\quad 16+12-10=18\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=4$, ambas expresiones valen $18$."
+                "why": "**Verificación:** con $x=4$, ambas expresiones valen $18$."
               }
             ]
           },
@@ -8018,7 +8018,7 @@
               },
               {
                 "math": "x^2-7x+12",
-                "why": "La suma es negativa y el producto es positivo. **El desarrollo termina aquí.**"
+                "why": "La suma es negativa y el producto es positivo."
               }
             ]
           },
@@ -8031,11 +8031,11 @@
               },
               {
                 "math": "4x^2+8x+3",
-                "why": "Calculamos. **El desarrollo termina aquí.**"
+                "why": "Calculamos."
               },
               {
                 "math": "x=1:\\quad 3\\cdot5=15,\\quad 4+8+3=15\\ \\checkmark",
-                "why": "**Verificación** (no forma parte del desarrollo): con $x=1$, ambas expresiones valen $15$."
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $15$."
               }
             ]
           }
@@ -8091,7 +8091,7 @@
       "group": 2,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Factorizar es escribir una suma o diferencia como un producto. La primera revisión consiste en buscar un factor que aparezca en todos los términos: $ab+ac=a(b+c)$.\n\nEl máximo factor común usa el máximo divisor común positivo de los coeficientes enteros y, en cada variable común, el menor exponente. Divide cada término por ese factor. Comprueba el resultado distribuyendo.",
+      "concept": "**Factorizar** es escribir una suma o una resta como un producto. Lo más directo es leer la distributiva al revés: $ab+ac=a(b+c)$.\n\nEl **máximo factor común** reúne el máximo común divisor de los coeficientes y cada letra que está en todos los términos, con su menor exponente. En el paréntesis queda cada término dividido por ese factor.",
       "example": "Factoriza $6x^3-9x^2$.\nEl máximo divisor común de $6$ y $9$ es $3$, y la menor potencia común es $x^2$.\n$$6x^3-9x^2=3x^2(2x-3)$$\nVerifica: $3x^2(2x)-3x^2(3)=6x^3-9x^2$.",
       "media": [],
       "practice": [
@@ -8278,7 +8278,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $8x - 56=\\square\\,\\left(x - 7\\right)$",
+          "q": "Completa el número que falta: $8x - 56=\\square\\,\\left(x - 7\\right)$. Escribe solo el número.",
           "answer": "8",
           "why": "$8\\cdot x=8x$ y $8\\cdot(-7)=-56$: el factor es $8$.",
           "level": 1
@@ -8286,7 +8286,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $8x - 64=\\square\\,\\left(x - 8\\right)$",
+          "q": "Completa el número que falta: $8x - 64=\\square\\,\\left(x - 8\\right)$. Escribe solo el número.",
           "answer": "8",
           "why": "$8\\cdot x=8x$ y $8\\cdot(-8)=-64$: el factor es $8$.",
           "level": 1
@@ -8294,7 +8294,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $14x + 7=\\square\\,\\left(2x + 1\\right)$",
+          "q": "Completa el número que falta: $14x + 7=\\square\\,\\left(2x + 1\\right)$. Escribe solo el número.",
           "answer": "7",
           "why": "$7\\cdot 2x=14x$ y $7\\cdot(1)=7$: el factor es $7$.",
           "level": 1
@@ -8302,7 +8302,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $40x + 56=\\square\\,\\left(5x + 7\\right)$",
+          "q": "Completa el número que falta: $40x + 56=\\square\\,\\left(5x + 7\\right)$. Escribe solo el número.",
           "answer": "8",
           "why": "$8\\cdot 5x=40x$ y $8\\cdot(7)=56$: el factor es $8$.",
           "level": 1
@@ -8310,7 +8310,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x + 12=\\square\\,\\left(x + 3\\right)$",
+          "q": "Completa el número que falta: $4x + 12=\\square\\,\\left(x + 3\\right)$. Escribe solo el número.",
           "answer": "4",
           "why": "$4\\cdot x=4x$ y $4\\cdot(3)=12$: el factor es $4$.",
           "level": 1
@@ -8358,7 +8358,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $4x^{2} + 4x=4x\\left(x + \\square\\right)$",
+          "q": "Completa el número que falta: $4x^{2} + 4x=4x\\left(x + \\square\\right)$. Escribe solo el número, con su signo.",
           "answer": "1",
           "why": "$4x\\cdot\\square=4x$, así que $\\square=1$.",
           "level": 2
@@ -8366,7 +8366,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $5x^{2} - 35x=5x\\left(x + \\square\\right)$",
+          "q": "Completa el número que falta: $5x^{2} - 35x=5x\\left(x + \\square\\right)$. Escribe solo el número, con su signo.",
           "answer": "-7",
           "why": "$5x\\cdot\\square=-35x$, así que $\\square=-7$.",
           "level": 2
@@ -8374,7 +8374,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $24x^{2} + 42x=6x\\left(4x + \\square\\right)$",
+          "q": "Completa el número que falta: $24x^{2} + 42x=6x\\left(4x + \\square\\right)$. Escribe solo el número, con su signo.",
           "answer": "7",
           "why": "$6x\\cdot\\square=42x$, así que $\\square=7$.",
           "level": 2
@@ -8382,7 +8382,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $2x^{2} + 12x=2x\\left(x + \\square\\right)$",
+          "q": "Completa el número que falta: $2x^{2} + 12x=2x\\left(x + \\square\\right)$. Escribe solo el número, con su signo.",
           "answer": "6",
           "why": "$2x\\cdot\\square=12x$, así que $\\square=6$.",
           "level": 2
@@ -8390,7 +8390,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $20x^{2} - 16x=4x\\left(5x + \\square\\right)$",
+          "q": "Completa el número que falta: $20x^{2} - 16x=4x\\left(5x + \\square\\right)$. Escribe solo el número, con su signo.",
           "answer": "-4",
           "why": "$4x\\cdot\\square=-16x$, así que $\\square=-4$.",
           "level": 2
@@ -8886,7 +8886,7 @@
       },
       "checks": [
         {
-          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $15$ m/s es $h=15t-5t^2$. ¿Cuál es la factorización que muestra cuándo $h=0$?",
+          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $15$ m/s es aproximadamente $h=15t-5t^2$. ¿Qué factorización permite ver en qué instantes $h=0$?",
           "options": [
             "$t\\left(15 - t\\right)$",
             "$5t\\left(3 - 5t\\right)$",
@@ -8905,9 +8905,9 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Un rectángulo tiene área $25x + 35$ cm² y un lado mide $5$ cm. Su otro lado es $5x + 7$ cm. Si el área fuera $25x + 35=\\square\\,(5x + 7)$, ¿qué número va en el recuadro? Escribe solo el número.",
-          "answer": "5",
-          "why": "El factor común de $25x$ y $35$ es $5$: $5(5x + 7)$."
+          "q": "Un rectángulo tiene área $25x + 35$ cm² y uno de sus lados mide $5$ cm. El otro lado mide $5x + \\square$ cm. ¿Qué número va en el recuadro? Escribe solo el número.",
+          "answer": "7",
+          "why": "Factorizamos el área con el lado conocido como factor común: $25x+35=5(5x+7)$. El otro lado mide $5x+7$ cm."
         },
         {
           "type": "input",
@@ -8931,7 +8931,7 @@
           "why": "$2\\cdot9\\cdot(36+1)=18\\cdot37=666$."
         },
         {
-          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $25$ m/s es $h=25t-5t^2$. ¿Cuál es la factorización que muestra cuándo $h=0$?",
+          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $25$ m/s es aproximadamente $h=25t-5t^2$. ¿Qué factorización permite ver en qué instantes $h=0$?",
           "options": [
             "$5\\left(5t - t\\right)$",
             "$5t\\left(5 - t\\right)$",
@@ -8948,7 +8948,7 @@
           ]
         },
         {
-          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $20$ m/s es $h=20t-5t^2$. ¿Cuál es la factorización que muestra cuándo $h=0$?",
+          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $20$ m/s es aproximadamente $h=20t-5t^2$. ¿Qué factorización permite ver en qué instantes $h=0$?",
           "options": [
             "$t\\left(20 - t\\right)$",
             "$5t\\left(4 - 5t\\right)$",
@@ -8967,9 +8967,9 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Un rectángulo tiene área $2x + 4$ cm² y un lado mide $2$ cm. Su otro lado es $x + 2$ cm. Si el área fuera $2x + 4=\\square\\,(x + 2)$, ¿qué número va en el recuadro? Escribe solo el número.",
-          "answer": "2",
-          "why": "El factor común de $2x$ y $4$ es $2$: $2(x + 2)$."
+          "q": "Un rectángulo tiene área $2x + 10$ cm² y uno de sus lados mide $2$ cm. El otro lado mide $x + \\square$ cm. ¿Qué número va en el recuadro? Escribe solo el número.",
+          "answer": "5",
+          "why": "Factorizamos el área con el lado conocido como factor común: $2x+10=2(x+5)$. El otro lado mide $x+5$ cm."
         },
         {
           "type": "input",
@@ -9010,7 +9010,7 @@
           "why": "$4\\cdot7\\cdot(14+1)=28\\cdot15=420$."
         },
         {
-          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $10$ m/s es $h=10t-5t^2$. ¿Cuál es la factorización que muestra cuándo $h=0$?",
+          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $10$ m/s es aproximadamente $h=10t-5t^2$. ¿Qué factorización permite ver en qué instantes $h=0$?",
           "options": [
             "$5t\\left(2 - 5t\\right)$",
             "$t\\left(10 - t\\right)$",
@@ -9036,26 +9036,26 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Un rectángulo tiene área $12x + 54$ cm² y un lado mide $6$ cm. Su otro lado es $2x + 9$ cm. Si el área fuera $12x + 54=\\square\\,(2x + 9)$, ¿qué número va en el recuadro? Escribe solo el número.",
-          "answer": "6",
-          "why": "El factor común de $12x$ y $54$ es $6$: $6(2x + 9)$."
+          "q": "Un rectángulo tiene área $12x + 54$ cm² y uno de sus lados mide $6$ cm. El otro lado mide $2x + \\square$ cm. ¿Qué número va en el recuadro? Escribe solo el número.",
+          "answer": "9",
+          "why": "Factorizamos el área con el lado conocido como factor común: $12x+54=6(2x+9)$. El otro lado mide $2x+9$ cm."
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Un rectángulo tiene área $18x + 48$ cm² y un lado mide $6$ cm. Su otro lado es $3x + 8$ cm. Si el área fuera $18x + 48=\\square\\,(3x + 8)$, ¿qué número va en el recuadro? Escribe solo el número.",
-          "answer": "6",
-          "why": "El factor común de $18x$ y $48$ es $6$: $6(3x + 8)$."
+          "q": "Un rectángulo tiene área $18x + 48$ cm² y uno de sus lados mide $6$ cm. El otro lado mide $3x + \\square$ cm. ¿Qué número va en el recuadro? Escribe solo el número.",
+          "answer": "8",
+          "why": "Factorizamos el área con el lado conocido como factor común: $18x+48=6(3x+8)$. El otro lado mide $3x+8$ cm."
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Un rectángulo tiene área $6x + 30$ cm² y un lado mide $6$ cm. Su otro lado es $x + 5$ cm. Si el área fuera $6x + 30=\\square\\,(x + 5)$, ¿qué número va en el recuadro? Escribe solo el número.",
-          "answer": "6",
-          "why": "El factor común de $6x$ y $30$ es $6$: $6(x + 5)$."
+          "q": "Un rectángulo tiene área $6x + 30$ cm² y uno de sus lados mide $6$ cm. El otro lado mide $x + \\square$ cm. ¿Qué número va en el recuadro? Escribe solo el número.",
+          "answer": "5",
+          "why": "Factorizamos el área con el lado conocido como factor común: $6x+30=6(x+5)$. El otro lado mide $x+5$ cm."
         },
         {
-          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $30$ m/s es $h=30t-5t^2$. ¿Cuál es la factorización que muestra cuándo $h=0$?",
+          "q": "La altura (en m) de una pelota lanzada hacia arriba con rapidez $30$ m/s es aproximadamente $h=30t-5t^2$. ¿Qué factorización permite ver en qué instantes $h=0$?",
           "options": [
             "$5\\left(6t - t\\right)$",
             "$5t\\left(6 - t\\right)$",
@@ -9074,9 +9074,9 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Un rectángulo tiene área $15x + 25$ cm² y un lado mide $5$ cm. Su otro lado es $3x + 5$ cm. Si el área fuera $15x + 25=\\square\\,(3x + 5)$, ¿qué número va en el recuadro? Escribe solo el número.",
+          "q": "Un rectángulo tiene área $15x + 25$ cm² y uno de sus lados mide $5$ cm. El otro lado mide $3x + \\square$ cm. ¿Qué número va en el recuadro? Escribe solo el número.",
           "answer": "5",
-          "why": "El factor común de $15x$ y $25$ es $5$: $5(3x + 5)$."
+          "why": "Factorizamos el área con el lado conocido como factor común: $15x+25=5(3x+5)$. El otro lado mide $3x+5$ cm."
         }
       ],
       "drawCheck": 5,
@@ -9085,7 +9085,7 @@
       "example4": "Extrae el máximo factor común de $168 x^{5} y^{2} - 18 x^{4} y$.\n\nResultado: $6 x^{4} y \\left(28 x y - 3\\right)$.\nEl máximo factor común es $6 x^{4} y$. Divide cada término por él: $6 x^{4} y \\left(28 x y - 3\\right)$. Verifica distribuyendo.",
       "learn": {
         "goal": "Al terminar podrás factorizar una expresión extrayendo su **máximo factor común** y comprobar el resultado multiplicando.",
-        "idea": "Factorizar es escribir una suma o diferencia como un producto. La primera revisión consiste en buscar un factor que aparezca en todos los términos: $ab+ac=a(b+c)$.\n\nEl máximo factor común usa el máximo divisor común positivo de los coeficientes enteros y, en cada variable común, el menor exponente. Divide cada término por ese factor. Comprueba el resultado distribuyendo.",
+        "idea": "**Factorizar** es escribir una suma o una resta como un producto. Lo más directo es leer la distributiva al revés: $ab+ac=a(b+c)$.\n\nEl **máximo factor común** reúne el máximo común divisor de los coeficientes y cada letra que está en todos los términos, con su menor exponente. En el paréntesis queda cada término dividido por ese factor.",
         "steps": {
           "title": "Factorizamos $6x+9$.",
           "items": [
@@ -9095,7 +9095,7 @@
             },
             {
               "math": "3(2x+3)",
-              "why": "Sacamos el $3$ como factor. **La factorización termina aquí.**",
+              "why": "Sacamos el $3$ como factor.",
               "side": {
                 "title": "Distributiva al revés",
                 "math": "ab+ac=a(b+c)"
@@ -9103,7 +9103,7 @@
             },
             {
               "math": "3(2x+3)=6x+9\\ \\checkmark",
-              "why": "**Verificación** (no forma parte de la factorización): multiplicamos y volvemos a la expresión original."
+              "why": "**Verificación:** multiplicamos y volvemos a la expresión original."
             }
           ]
         },
@@ -9121,11 +9121,11 @@
               },
               {
                 "math": "3x^2(2x-3)",
-                "why": "Sacamos $3x^2$ como factor. **La factorización termina aquí.**"
+                "why": "Sacamos $3x^2$ como factor."
               },
               {
                 "math": "3x^2\\cdot2x-3x^2\\cdot3=6x^3-9x^2\\ \\checkmark",
-                "why": "**Verificación** (no forma parte de la factorización): multiplicamos y volvemos a la expresión original."
+                "why": "**Verificación:** multiplicamos y volvemos a la expresión original."
               }
             ]
           },
@@ -9138,7 +9138,7 @@
               },
               {
                 "math": "4ab(3a-2b+1)",
-                "why": "Sacamos $4ab$ como factor. El $1$ no se puede omitir. **La factorización termina aquí.**"
+                "why": "Sacamos $4ab$ como factor. El $1$ no se puede omitir."
               }
             ]
           },
@@ -9151,11 +9151,11 @@
               },
               {
                 "math": "(x+2)(x+5)",
-                "why": "Sacamos $(x+2)$ como factor. **La factorización termina aquí.**"
+                "why": "Sacamos $(x+2)$ como factor."
               },
               {
                 "math": "x=1:\\quad 3+15=18,\\quad 3\\cdot6=18\\ \\checkmark",
-                "why": "**Verificación** (no forma parte de la factorización): con $x=1$, ambas expresiones valen $18$."
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $18$."
               }
             ]
           }
@@ -9212,7 +9212,7 @@
       "group": 2,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "A veces no hay un factor común a todos los sumandos, pero sí se puede extraer uno en cada grupo de términos. La meta es que aparezca un mismo binomio en ambos grupos.\n\nPor ejemplo, $ax+ay+bx+by=a(x+y)+b(x+y)=(a+b)(x+y)$. Si al agrupar aparece el binomio opuesto, puedes extraer un signo menos. Comprueba siempre con la distributiva.",
+      "concept": "En $ax+ay+bx+by$ no hay un factor común a los cuatro términos, pero sí de a pares: $a(x+y)+b(x+y)$.\n\nAhora el binomio $(x+y)$ está en las dos partes y se puede extraer: $(x+y)(a+b)$. La clave es que aparezca el **mismo binomio** en ambos grupos.",
       "example": "Factoriza $x^2+3x+2x+6$.\nAgrupa: $(x^2+3x)+(2x+6)$.\nExtrae: $x(x+3)+2(x+3)=(x+2)(x+3)$.\nVerifica desarrollando: $x^2+3x+2x+6=x^2+5x+6$.",
       "media": [],
       "practice": [
@@ -9439,7 +9439,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + x + 8x + 8=(x + 1)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + x + 8x + 8=(x + 1)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "8",
           "why": "Del segundo grupo: $8x + 8=8(x+1)$. El número es $8$.",
           "level": 1
@@ -9447,7 +9447,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + 2x + 3x + 6=(x + 2)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + 2x + 3x + 6=(x + 2)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "3",
           "why": "Del segundo grupo: $3x + 6=3(x+2)$. El número es $3$.",
           "level": 1
@@ -9455,7 +9455,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + 6x + x + 6=(x + 6)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + 6x + x + 6=(x + 6)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "1",
           "why": "Del segundo grupo: $x + 6=1(x+6)$. El número es $1$.",
           "level": 1
@@ -9463,7 +9463,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + 4x + 5x + 20=(x + 4)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + 4x + 5x + 20=(x + 4)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "5",
           "why": "Del segundo grupo: $5x + 20=5(x+4)$. El número es $5$.",
           "level": 1
@@ -9471,7 +9471,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + 2x + 8x + 16=(x + 2)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + 2x + 8x + 16=(x + 2)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "8",
           "why": "Del segundo grupo: $8x + 16=8(x+2)$. El número es $8$.",
           "level": 1
@@ -9479,7 +9479,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + 3x - 4x - 12=(x + 3)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + 3x - 4x - 12=(x + 3)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "-4",
           "why": "Del segundo grupo: $-4x - 12=-4(x+3)$. El número es $-4$.",
           "level": 2
@@ -9487,7 +9487,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} + 7x - 6x - 42=(x + 7)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} + 7x - 6x - 42=(x + 7)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "-6",
           "why": "Del segundo grupo: $-6x - 42=-6(x+7)$. El número es $-6$.",
           "level": 2
@@ -9495,7 +9495,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} - 7x + 9x - 63=(x - 7)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} - 7x + 9x - 63=(x - 7)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "9",
           "why": "Del segundo grupo: $9x - 63=9(x-7)$. El número es $9$.",
           "level": 2
@@ -9503,7 +9503,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} - 3x - 5x + 15=(x - 3)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} - 3x - 5x + 15=(x - 3)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "-5",
           "why": "Del segundo grupo: $-5x + 15=-5(x-3)$. El número es $-5$.",
           "level": 2
@@ -9511,7 +9511,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $x^{2} - 3x + 9x - 27=(x - 3)(x + \\square)$",
+          "q": "Completa el número que falta: $x^{2} - 3x + 9x - 27=(x - 3)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "9",
           "why": "Del segundo grupo: $9x - 27=9(x-3)$. El número es $9$.",
           "level": 2
@@ -9919,7 +9919,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $5xy + 30x + 3y + 18=(y + 6)(5x + \\square)$",
+          "q": "Completa el número que falta: $5xy + 30x + 3y + 18=(y + 6)(5x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "3",
           "why": "$3y + 18=3(y+6)$: el número es $3$.",
           "level": 3
@@ -9927,7 +9927,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $5xy - 15x + 2y - 6=(y - 3)(5x + \\square)$",
+          "q": "Completa el número que falta: $5xy - 15x + 2y - 6=(y - 3)(5x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "2",
           "why": "$2y - 6=2(y-3)$: el número es $2$.",
           "level": 3
@@ -9935,7 +9935,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $5xy - 30x + 4y - 24=(y - 6)(5x + \\square)$",
+          "q": "Completa el número que falta: $5xy - 30x + 4y - 24=(y - 6)(5x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "4",
           "why": "$4y - 24=4(y-6)$: el número es $4$.",
           "level": 3
@@ -9943,7 +9943,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $5xy + 15x + 2y + 6=(y + 3)(5x + \\square)$",
+          "q": "Completa el número que falta: $5xy + 15x + 2y + 6=(y + 3)(5x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "2",
           "why": "$2y + 6=2(y+3)$: el número es $2$.",
           "level": 3
@@ -9951,7 +9951,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $4xy - 20x + 3y - 15=(y - 5)(4x + \\square)$",
+          "q": "Completa el número que falta: $4xy - 20x + 3y - 15=(y - 5)(4x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "3",
           "why": "$3y - 15=3(y-5)$: el número es $3$.",
           "level": 3
@@ -9999,7 +9999,7 @@
       ],
       "draw": 5,
       "check": {
-        "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $3x$ e $3y$ (en m²). ¿Qué expresión da las dimensiones del campo completo?",
+        "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $3x$ y $3y$ (en m²). El campo completo es un rectángulo. ¿Qué producto muestra sus dimensiones?",
         "options": [
           "$\\left(x + 3\\right)\\left(a + y\\right)$",
           "$\\left(x + y\\right)\\left(a + 3\\right)$",
@@ -10017,7 +10017,7 @@
       },
       "checks": [
         {
-          "q": "El balance de un experimento se modela con $3xy + 9x - 4y - 12$. ¿Cuál es su factorización?",
+          "q": "El área de una lámina rectangular es $3xy + 9x - 4y - 12$ cm². ¿Qué producto da sus dos lados?",
           "options": [
             "$\\left(3y + 3\\right)\\left(x - 4\\right)$",
             "$\\left(y + 3\\right)\\left(3x + 4\\right)$",
@@ -10034,7 +10034,7 @@
           ]
         },
         {
-          "q": "El balance de un experimento se modela con $2xy + 4x - 5y - 10$. ¿Cuál es su factorización?",
+          "q": "El área de una lámina rectangular es $2xy + 4x - 5y - 10$ cm². ¿Qué producto da sus dos lados?",
           "options": [
             "$\\left(y + 2\\right)\\left(2x - 5\\right)$",
             "$\\left(2y + 2\\right)\\left(x - 5\\right)$",
@@ -10072,7 +10072,7 @@
           "why": "$x(x+4)+6(x+4)=(x+4)(x+6)$."
         },
         {
-          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $7x$ e $7y$ (en m²). ¿Qué expresión da las dimensiones del campo completo?",
+          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $7x$ y $7y$ (en m²). El campo completo es un rectángulo. ¿Qué producto muestra sus dimensiones?",
           "options": [
             "$\\left(x + 7\\right)\\left(a + y\\right)$",
             "$\\left(a + x\\right)\\left(7 + y\\right)$",
@@ -10096,7 +10096,7 @@
           "why": "$x(x+6)+7(x+6)=(x+6)(x+7)$."
         },
         {
-          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $8x$ e $8y$ (en m²). ¿Qué expresión da las dimensiones del campo completo?",
+          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $8x$ y $8y$ (en m²). El campo completo es un rectángulo. ¿Qué producto muestra sus dimensiones?",
           "options": [
             "$\\left(a + x\\right)\\left(8 + y\\right)$",
             "$8a\\left(x + y\\right)$",
@@ -10113,7 +10113,7 @@
           ]
         },
         {
-          "q": "El balance de un experimento se modela con $3xy + 9x - 2y - 6$. ¿Cuál es su factorización?",
+          "q": "El área de una lámina rectangular es $3xy + 9x - 2y - 6$ cm². ¿Qué producto da sus dos lados?",
           "options": [
             "$\\left(y - 3\\right)\\left(3x - 2\\right)$",
             "$\\left(3y + 3\\right)\\left(x - 2\\right)$",
@@ -10130,7 +10130,7 @@
           ]
         },
         {
-          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $5x$ e $5y$ (en m²). ¿Qué expresión da las dimensiones del campo completo?",
+          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $5x$ y $5y$ (en m²). El campo completo es un rectángulo. ¿Qué producto muestra sus dimensiones?",
           "options": [
             "$\\left(x + y\\right)\\left(a + 5\\right)$",
             "$\\left(x + 5\\right)\\left(a + y\\right)$",
@@ -10154,7 +10154,7 @@
           "why": "$(x+5)(x+5)$ con $x=7$: $12\\cdot12=144$ m²."
         },
         {
-          "q": "El balance de un experimento se modela con $2xy + 4x - y - 2$. ¿Cuál es su factorización?",
+          "q": "El área de una lámina rectangular es $2xy + 4x - y - 2$ cm². ¿Qué producto da sus dos lados?",
           "options": [
             "$\\left(y + 2\\right)\\left(2x + 1\\right)$",
             "$\\left(y - 2\\right)\\left(2x - 1\\right)$",
@@ -10199,7 +10199,7 @@
           "why": "$x(x+5)+5(x+5)=(x+5)(x+5)$."
         },
         {
-          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $6x$ e $6y$ (en m²). ¿Qué expresión da las dimensiones del campo completo?",
+          "q": "Un campo experimental está dividido en cuatro parcelas de áreas $ax$, $ay$, $6x$ y $6y$ (en m²). El campo completo es un rectángulo. ¿Qué producto muestra sus dimensiones?",
           "options": [
             "$\\left(x + y\\right)\\left(a + 6\\right)$",
             "$\\left(a + x\\right)\\left(6 + y\\right)$",
@@ -10216,7 +10216,7 @@
           ]
         },
         {
-          "q": "El balance de un experimento se modela con $5xy + 25x - 2y - 10$. ¿Cuál es su factorización?",
+          "q": "El área de una lámina rectangular es $5xy + 25x - 2y - 10$ cm². ¿Qué producto da sus dos lados?",
           "options": [
             "$\\left(y - 5\\right)\\left(5x - 2\\right)$",
             "$\\left(y + 5\\right)\\left(5x - 2\\right)$",
@@ -10246,7 +10246,7 @@
       "example4": "Factoriza por agrupación: $5 x^{2} + 15 x y - 8 x - 24 y$.\n\nResultado: $\\left(x + 3 y\\right) \\left(5 x - 8\\right)$.\nAgrupa los dos primeros y los dos últimos términos. Extrae un factor de cada grupo y luego el binomio común: $\\left(x + 3 y\\right) \\left(5 x - 8\\right)$. Distribuir comprueba la igualdad.",
       "learn": {
         "goal": "Al terminar podrás factorizar expresiones de cuatro términos **agrupándolos** para que aparezca un binomio común.",
-        "idea": "A veces no hay un factor común a todos los sumandos, pero sí se puede extraer uno en cada grupo de términos. La meta es que aparezca un mismo binomio en ambos grupos.\n\nPor ejemplo, $ax+ay+bx+by=a(x+y)+b(x+y)=(a+b)(x+y)$. Si al agrupar aparece el binomio opuesto, puedes extraer un signo menos. Comprueba siempre con la distributiva.",
+        "idea": "En $ax+ay+bx+by$ no hay un factor común a los cuatro términos, pero sí de a pares: $a(x+y)+b(x+y)$.\n\nAhora el binomio $(x+y)$ está en las dos partes y se puede extraer: $(x+y)(a+b)$. La clave es que aparezca el **mismo binomio** en ambos grupos.",
         "steps": {
           "title": "Factorizamos $x^2+3x+2x+6$.",
           "items": [
@@ -10260,11 +10260,11 @@
             },
             {
               "math": "(x+3)(x+2)",
-              "why": "Sacamos $(x+3)$ como factor común. **La factorización termina aquí.**"
+              "why": "Sacamos $(x+3)$ como factor común."
             },
             {
               "math": "(x+3)(x+2)=x^2+5x+6\\ \\checkmark",
-              "why": "**Verificación** (no forma parte de la factorización): multiplicamos y obtenemos la expresión original reducida."
+              "why": "**Verificación:** multiplicamos y obtenemos la expresión original reducida."
             }
           ]
         },
@@ -10282,7 +10282,7 @@
               },
               {
                 "math": "(x+y)(a+3)",
-                "why": "Sacamos $(x+y)$ como factor común. **La factorización termina aquí.**"
+                "why": "Sacamos $(x+y)$ como factor común."
               }
             ]
           },
@@ -10303,11 +10303,11 @@
               },
               {
                 "math": "(y+3)(2x-1)",
-                "why": "Sacamos $(y+3)$ como factor común. **La factorización termina aquí.**"
+                "why": "Sacamos $(y+3)$ como factor común."
               },
               {
                 "math": "x=1,\\ y=1:\\quad 2+6-1-3=4,\\quad 4\\cdot1=4\\ \\checkmark",
-                "why": "**Verificación** (no forma parte de la factorización): con $x=1$ e $y=1$, ambas expresiones valen $4$."
+                "why": "**Verificación:** con $x=1$ e $y=1$, ambas expresiones valen $4$."
               }
             ]
           },
@@ -10324,7 +10324,7 @@
               },
               {
                 "math": "(x-2)(x^2+5)",
-                "why": "Sacamos $(x-2)$ como factor común. **La factorización termina aquí.**"
+                "why": "Sacamos $(x-2)$ como factor común."
               }
             ]
           }
@@ -10381,7 +10381,7 @@
       "group": 3,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Una resta de dos cuadrados puede escribirse como suma por diferencia: $a^2-b^2=(a-b)(a+b)$. Es la identidad ya estudiada, leída desde el resultado hacia los factores.\n\nIdentifica las raíces de ambos cuadrados y construye dos binomios, uno con resta y otro con suma. Una suma de cuadrados no usa esta identidad. Si existe factor común, conviene extraerlo primero.",
+      "concept": "Ya sabes que $(a+b)(a-b)=a^2-b^2$. Leída al revés, esa igualdad sirve para factorizar: $a^2-b^2=(a-b)(a+b)$.\n\nSe necesitan dos cosas: que ambos términos sean cuadrados, como $9x^2=(3x)^2$ y $16=4^2$, y que uno **reste** al otro.",
       "example": "Factoriza $9x^2-16$.\nReconoce $9x^2=(3x)^2$ y $16=4^2$.\n$$9x^2-16=(3x-4)(3x+4)$$\nVerifica desarrollando: $9x^2+12x-12x-16=9x^2-16$.",
       "media": [],
       "practice": [
@@ -10568,7 +10568,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} - 81=(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $x^{2} - 81=(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "9",
           "why": "$9^2=81$: el número es $9$.",
           "level": 1
@@ -10576,7 +10576,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $y^{2} - 100=(y - \\square)(y + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $y^{2} - 100=(y - \\square)(y + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "10",
           "why": "$10^2=100$: el número es $10$.",
           "level": 1
@@ -10584,7 +10584,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $m^{2} - 25=(m - \\square)(m + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $m^{2} - 25=(m - \\square)(m + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "5",
           "why": "$5^2=25$: el número es $5$.",
           "level": 1
@@ -10592,7 +10592,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $t^{2} - 16=(t - \\square)(t + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $t^{2} - 16=(t - \\square)(t + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "4",
           "why": "$4^2=16$: el número es $4$.",
           "level": 1
@@ -10600,7 +10600,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $y^{2} - 81=(y - \\square)(y + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $y^{2} - 81=(y - \\square)(y + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "9",
           "why": "$9^2=81$: el número es $9$.",
           "level": 1
@@ -10608,7 +10608,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $t^{2} - 81=(t - \\square)(t + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $t^{2} - 81=(t - \\square)(t + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "9",
           "why": "$9^2=81$: el número es $9$.",
           "level": 1
@@ -10616,7 +10616,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} - 49=(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $x^{2} - 49=(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "7",
           "why": "$7^2=49$: el número es $7$.",
           "level": 1
@@ -10624,7 +10624,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} - 36=(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $x^{2} - 36=(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "6",
           "why": "$6^2=36$: el número es $6$.",
           "level": 1
@@ -10632,7 +10632,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $m^{2} - 49=(m - \\square)(m + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $m^{2} - 49=(m - \\square)(m + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "7",
           "why": "$7^2=49$: el número es $7$.",
           "level": 1
@@ -10640,7 +10640,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $a^{2} - 49=(a - \\square)(a + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $a^{2} - 49=(a - \\square)(a + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "7",
           "why": "$7^2=49$: el número es $7$.",
           "level": 1
@@ -10648,7 +10648,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x^{2} - 81=(\\square\\,x - 9)(\\square\\,x + 9)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $4x^{2} - 81=(\\square\\,x - 9)(\\square\\,x + 9)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "2",
           "why": "$4x^2=(2x)^2$: el número es $2$.",
           "level": 2
@@ -10656,7 +10656,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x^{2} - 9=(\\square\\,x - 3)(\\square\\,x + 3)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $4x^{2} - 9=(\\square\\,x - 3)(\\square\\,x + 3)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "2",
           "why": "$4x^2=(2x)^2$: el número es $2$.",
           "level": 2
@@ -10664,7 +10664,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $16x^{2} - 1=(\\square\\,x - 1)(\\square\\,x + 1)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $16x^{2} - 1=(\\square\\,x - 1)(\\square\\,x + 1)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "4",
           "why": "$16x^2=(4x)^2$: el número es $4$.",
           "level": 2
@@ -10672,7 +10672,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $9x^{2} - 16=(\\square\\,x - 4)(\\square\\,x + 4)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $9x^{2} - 16=(\\square\\,x - 4)(\\square\\,x + 4)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "3",
           "why": "$9x^2=(3x)^2$: el número es $3$.",
           "level": 2
@@ -10680,7 +10680,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $25x^{2} - 49=(\\square\\,x - 7)(\\square\\,x + 7)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $25x^{2} - 49=(\\square\\,x - 7)(\\square\\,x + 7)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "5",
           "why": "$25x^2=(5x)^2$: el número es $5$.",
           "level": 2
@@ -10794,15 +10794,15 @@
           ]
         },
         {
-          "q": "¿Cómo se factoriza $9x^{2} + 81$?",
+          "q": "¿Se puede factorizar $9x^{2} + 81$ como diferencia de cuadrados?",
           "options": [
-            "$\\left(3x + 9\\right)\\left(3x - 9\\right)$",
-            "$\\left(3x + 9\\right)^{2}$",
-            "No se puede factorizar como diferencia de cuadrados: es una suma",
-            "$\\left(3x - 9\\right)^{2}$"
+            "Sí: es igual a $\\left(3x + 9\\right)\\left(3x - 9\\right)$",
+            "Sí: es igual a $\\left(3x + 9\\right)^{2}$",
+            "No: es una suma de cuadrados, no una resta",
+            "Sí: es igual a $\\left(3x - 9\\right)^{2}$"
           ],
           "correct": 2,
-          "why": "Al multiplicar $(3x+9)(3x-9)$ se obtiene una **resta**. Una suma de cuadrados no se factoriza en los reales.",
+          "why": "$(3x+9)(3x-9)=9x^2-81$, que es una **resta**; aquí hay una suma. Lo que sí se puede hacer es extraer el factor común: $9x^2+81=9(x^2+9)$.",
           "level": 2,
           "fb": [
             "Ese producto da una **resta** de cuadrados; aquí hay una suma.",
@@ -10812,15 +10812,15 @@
           ]
         },
         {
-          "q": "¿Cómo se factoriza $4x^{2} + 36$?",
+          "q": "¿Se puede factorizar $4x^{2} + 36$ como diferencia de cuadrados?",
           "options": [
-            "$\\left(2x - 6\\right)^{2}$",
-            "$\\left(2x + 6\\right)\\left(2x - 6\\right)$",
-            "No se puede factorizar como diferencia de cuadrados: es una suma",
-            "$\\left(2x + 6\\right)^{2}$"
+            "Sí: es igual a $\\left(2x - 6\\right)^{2}$",
+            "Sí: es igual a $\\left(2x + 6\\right)\\left(2x - 6\\right)$",
+            "No: es una suma de cuadrados, no una resta",
+            "Sí: es igual a $\\left(2x + 6\\right)^{2}$"
           ],
           "correct": 2,
-          "why": "Al multiplicar $(2x+6)(2x-6)$ se obtiene una **resta**. Una suma de cuadrados no se factoriza en los reales.",
+          "why": "$(2x+6)(2x-6)=4x^2-36$, que es una **resta**; aquí hay una suma. Lo que sí se puede hacer es extraer el factor común: $4x^2+36=4(x^2+9)$.",
           "level": 2,
           "fb": [
             "Ese cuadrado tiene término central; aquí no hay.",
@@ -10830,15 +10830,15 @@
           ]
         },
         {
-          "q": "¿Cómo se factoriza $16x^{2} + 25$?",
+          "q": "¿Se puede factorizar $16x^{2} + 25$ como diferencia de cuadrados?",
           "options": [
-            "No se puede factorizar como diferencia de cuadrados: es una suma",
-            "$\\left(4x + 5\\right)^{2}$",
-            "$\\left(4x + 5\\right)\\left(4x - 5\\right)$",
-            "$\\left(4x - 5\\right)^{2}$"
+            "No: es una suma de cuadrados, no una resta",
+            "Sí: es igual a $\\left(4x + 5\\right)^{2}$",
+            "Sí: es igual a $\\left(4x + 5\\right)\\left(4x - 5\\right)$",
+            "Sí: es igual a $\\left(4x - 5\\right)^{2}$"
           ],
           "correct": 0,
-          "why": "Al multiplicar $(4x+5)(4x-5)$ se obtiene una **resta**. Una suma de cuadrados no se factoriza en los reales.",
+          "why": "$(4x+5)(4x-5)=16x^2-25$, que es una **resta**; aquí hay una suma. En los números reales, $16x^2+25$ no se puede factorizar.",
           "level": 2,
           "fb": [
             "",
@@ -10848,15 +10848,15 @@
           ]
         },
         {
-          "q": "¿Cómo se factoriza $x^{2} + 81$?",
+          "q": "¿Se puede factorizar $x^{2} + 81$ como diferencia de cuadrados?",
           "options": [
-            "$\\left(x - 9\\right)^{2}$",
-            "No se puede factorizar como diferencia de cuadrados: es una suma",
-            "$\\left(x + 9\\right)^{2}$",
-            "$\\left(x + 9\\right)\\left(x - 9\\right)$"
+            "Sí: es igual a $\\left(x - 9\\right)^{2}$",
+            "No: es una suma de cuadrados, no una resta",
+            "Sí: es igual a $\\left(x + 9\\right)^{2}$",
+            "Sí: es igual a $\\left(x + 9\\right)\\left(x - 9\\right)$"
           ],
           "correct": 1,
-          "why": "Al multiplicar $(x+9)(x-9)$ se obtiene una **resta**. Una suma de cuadrados no se factoriza en los reales.",
+          "why": "$(x+9)(x-9)=x^2-81$, que es una **resta**; aquí hay una suma. En los números reales, $x^2+81$ no se puede factorizar.",
           "level": 2,
           "fb": [
             "Ese cuadrado tiene término central; aquí no hay.",
@@ -11034,7 +11034,7 @@
         {
           "q": "Factoriza $a^{2} - 4b^{2}$.",
           "options": [
-            "$\\left(a - 2b\\right)\\left(a - 2b\\right)$",
+            "$\\left(a + 2b\\right)^{2}$",
             "$\\left(a - 2b\\right)^{2}$",
             "$\\left(a - 4b\\right)\\left(a + b\\right)$",
             "$\\left(a - 2b\\right)\\left(a + 2b\\right)$"
@@ -11043,7 +11043,7 @@
           "why": "$(a)^2-(2b)^2=(a-2b)(a+2b)$.",
           "level": 3,
           "fb": [
-            "Los dos factores deben tener signos distintos.",
+            "Ese cuadrado tiene término central; aquí no hay.",
             "El cuadrado de un binomio tiene término central; aquí no hay.",
             "Se usan las raíces de cada término.",
             ""
@@ -11054,7 +11054,7 @@
           "options": [
             "$\\left(a - 4b\\right)\\left(a + 4b\\right)$",
             "$\\left(a - 4b\\right)^{2}$",
-            "$\\left(a - 4b\\right)\\left(a - 4b\\right)$",
+            "$\\left(a + 4b\\right)^{2}$",
             "$\\left(a - 16b\\right)\\left(a + b\\right)$"
           ],
           "correct": 0,
@@ -11063,7 +11063,7 @@
           "fb": [
             "",
             "El cuadrado de un binomio tiene término central; aquí no hay.",
-            "Los dos factores deben tener signos distintos.",
+            "Ese cuadrado tiene término central; aquí no hay.",
             "Se usan las raíces de cada término."
           ]
         },
@@ -11072,7 +11072,7 @@
           "options": [
             "$\\left(5a - 4b\\right)^{2}$",
             "$\\left(5a - 4b\\right)\\left(5a + 4b\\right)$",
-            "$\\left(5a - 4b\\right)\\left(5a - 4b\\right)$",
+            "$\\left(5a + 4b\\right)^{2}$",
             "$\\left(25a - 16b\\right)\\left(a + b\\right)$"
           ],
           "correct": 1,
@@ -11081,14 +11081,14 @@
           "fb": [
             "El cuadrado de un binomio tiene término central; aquí no hay.",
             "",
-            "Los dos factores deben tener signos distintos.",
+            "Ese cuadrado tiene término central; aquí no hay.",
             "Se usan las raíces de cada término."
           ]
         },
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $7x^{2} - 112=7(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $7x^{2} - 112=7(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "4",
           "why": "$7x^2-112=7(x^2-16)=7(x-4)(x+4)$.",
           "level": 3
@@ -11096,7 +11096,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x^{2} - 196=4(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $4x^{2} - 196=4(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "7",
           "why": "$4x^2-196=4(x^2-49)=4(x-7)(x+7)$.",
           "level": 3
@@ -11104,7 +11104,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $2x^{2} - 162=2(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $2x^{2} - 162=2(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "9",
           "why": "$2x^2-162=2(x^2-81)=2(x-9)(x+9)$.",
           "level": 3
@@ -11112,7 +11112,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $5x^{2} - 20=5(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $5x^{2} - 20=5(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "2",
           "why": "$5x^2-20=5(x^2-4)=5(x-2)(x+2)$.",
           "level": 3
@@ -11120,7 +11120,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x^{2} - 256=4(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros).",
+          "q": "Completa el número que falta: $4x^{2} - 256=4(x - \\square)(x + \\square)$ (el mismo número en ambos recuadros). Escribe solo el número.",
           "answer": "8",
           "why": "$4x^2-256=4(x^2-64)=4(x-8)(x+8)$.",
           "level": 3
@@ -11365,7 +11365,7 @@
       "example4": "Factoriza como suma por diferencia: $16 x^{2} y^{2} - 81 y^{4}$.\n\nResultado: $\\left(4 x y - 9 y^{2}\\right) \\left(4 x y + 9 y^{2}\\right)$.\nReconoce $16 x^{2} y^{2}$ y $81 y^{4}$ como cuadrados. Usa $A^2-B^2=(A-B)(A+B)$: $\\left(4 x y - 9 y^{2}\\right) \\left(4 x y + 9 y^{2}\\right)$.",
       "learn": {
         "goal": "Al terminar podrás reconocer una **diferencia de cuadrados** y factorizarla como $(a-b)(a+b)$.",
-        "idea": "Una resta de dos cuadrados puede escribirse como suma por diferencia: $a^2-b^2=(a-b)(a+b)$. Es la identidad ya estudiada, leída desde el resultado hacia los factores.\n\nIdentifica las raíces de ambos cuadrados y construye dos binomios, uno con resta y otro con suma. Una suma de cuadrados no usa esta identidad. Si existe factor común, conviene extraerlo primero.",
+        "idea": "Ya sabes que $(a+b)(a-b)=a^2-b^2$. Leída al revés, esa igualdad sirve para factorizar: $a^2-b^2=(a-b)(a+b)$.\n\nSe necesitan dos cosas: que ambos términos sean cuadrados, como $9x^2=(3x)^2$ y $16=4^2$, y que uno **reste** al otro.",
         "steps": {
           "title": "Factorizamos $x^2-9$.",
           "items": [
@@ -11379,11 +11379,11 @@
             },
             {
               "math": "(x-3)(x+3)",
-              "why": "Usamos la identidad con $a=x$ y $b=3$. **La factorización termina aquí.**"
+              "why": "Usamos la identidad con $a=x$ y $b=3$."
             },
             {
               "math": "x=4:\\quad 16-9=7,\\quad 1\\cdot7=7\\ \\checkmark",
-              "why": "**Verificación** (no forma parte de la factorización): con $x=4$, ambas expresiones valen $7$."
+              "why": "**Verificación:** con $x=4$, ambas expresiones valen $7$."
             }
           ]
         },
@@ -11397,7 +11397,7 @@
               },
               {
                 "math": "(3x-4)(3x+4)",
-                "why": "Usamos la identidad con $a=3x$ y $b=4$. **La factorización termina aquí.**"
+                "why": "Usamos la identidad con $a=3x$ y $b=4$."
               }
             ]
           },
@@ -11410,11 +11410,11 @@
               },
               {
                 "math": "2(x-5)(x+5)",
-                "why": "Lo que queda es una diferencia de cuadrados. **La factorización termina aquí.**"
+                "why": "Lo que queda es una diferencia de cuadrados."
               },
               {
                 "math": "x=6:\\quad 72-50=22,\\quad 2\\cdot1\\cdot11=22\\ \\checkmark",
-                "why": "**Verificación** (no forma parte de la factorización): con $x=6$, ambas expresiones valen $22$."
+                "why": "**Verificación:** con $x=6$, ambas expresiones valen $22$."
               }
             ]
           },
@@ -11431,12 +11431,12 @@
               },
               {
                 "math": "(x-2)(x+2)(x^2+4)",
-                "why": "$x^2-4$ vuelve a ser diferencia de cuadrados; $x^2+4$ es una suma de cuadrados y no se factoriza en los reales. **La factorización termina aquí.**"
+                "why": "$x^2-4$ vuelve a ser diferencia de cuadrados; $x^2+4$ es una suma de cuadrados y no se factoriza en los reales."
               }
             ]
           }
         ],
-        "warn": "Una **suma** de cuadrados, como $x^2+9$, no se factoriza en los números reales. Y antes de usar la identidad, saca el factor común: $2x^2-50=2(x-5)(x+5)$.",
+        "warn": "Una **suma** de cuadrados, como $x^2+9$, no se factoriza en los números reales: esta identidad es solo para restas. Y antes de usarla, saca el factor común: $2x^2-50=2(x^2-25)=2(x-5)(x+5)$.",
         "figure": {
           "svg": "<svg viewBox=\"0 0 270 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Un cuadrado de lado a sin un cuadrado de lado b se reordena como un rectángulo de lados a más b y a menos b\" font-family=\"Nunito,system-ui,sans-serif\" fill=\"#2b2a6b\"><path d=\"M50 30 h130 v80 h-50 v50 h-80 z\" fill=\"#dff2ea\" stroke=\"#1f5c4a\" stroke-width=\"2\"/><rect x=\"130\" y=\"110\" width=\"50\" height=\"50\" fill=\"none\" stroke=\"#1f5c4a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"155\" y=\"142\" font-size=\"18\" text-anchor=\"middle\" fill=\"#55556f\" font-family=\"Georgia,serif\" font-style=\"italic\">b²</text><text x=\"98\" y=\"80\" font-size=\"19\" text-anchor=\"middle\" fill=\"#2b2a6b\" font-family=\"Georgia,serif\" font-style=\"italic\">a² − b²</text><text x=\"115\" y=\"22\" font-size=\"18\" text-anchor=\"middle\" fill=\"#55556f\" font-family=\"Georgia,serif\" font-style=\"italic\">a</text><text x=\"36\" y=\"100\" font-size=\"18\" text-anchor=\"middle\" fill=\"#55556f\" font-family=\"Georgia,serif\" font-style=\"italic\">a</text><text x=\"196\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" fill=\"#55556f\" font-family=\"Georgia,serif\" font-style=\"italic\">b</text><path d=\"M115 168 v26\" stroke=\"#1f5c4a\" stroke-width=\"2.5\" marker-end=\"url(#u2ar2)\"/><defs><marker id=\"u2ar2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1f5c4a\"/></marker></defs><rect x=\"30\" y=\"222\" width=\"180\" height=\"80\" fill=\"#dff2ea\" stroke=\"#1f5c4a\" stroke-width=\"2\"/><line x1=\"160\" y1=\"222\" x2=\"160\" y2=\"302\" stroke=\"#1f5c4a\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"214\" font-size=\"18\" text-anchor=\"middle\" fill=\"#55556f\" font-family=\"Georgia,serif\" font-style=\"italic\">a + b</text><text x=\"218\" y=\"268\" font-size=\"16\" text-anchor=\"start\" fill=\"#55556f\" font-family=\"Georgia,serif\" font-style=\"italic\">a − b</text><text x=\"95\" y=\"269\" font-size=\"19\" text-anchor=\"middle\" fill=\"#2b2a6b\" font-family=\"Georgia,serif\" font-style=\"italic\">a² − b²</text><text x=\"135\" y=\"332\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2b2a6b\" font-weight=\"800\">a² − b² = (a + b)(a − b)</text></svg>",
           "caption": "Leída al revés: una resta de dos cuadrados se escribe como un producto."
@@ -11488,7 +11488,7 @@
       "group": 3,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Un trinomio es cuadrado perfecto si dos términos son cuadrados y el tercero es el doble producto de sus raíces, con signo más o menos.\n\nLas identidades inversas son $a^2+2ab+b^2=(a+b)^2$ y $a^2-2ab+b^2=(a-b)^2$. No basta con mirar los extremos: verifica el término central antes de escribir el cuadrado del binomio.",
+      "concept": "Como $(a+b)^2=a^2+2ab+b^2$, un trinomio con esa forma vuelve a ser el cuadrado de un binomio. Si el término central es negativo, resulta $(a-b)^2$.\n\nQue los extremos sean cuadrados no basta: el término central debe ser el **doble producto** de sus raíces.",
       "example": "Factoriza $4x^2-12x+9$.\nLas raíces de los extremos son $2x$ y $3$; su doble producto es $12x$.\nComo el término central es negativo: $4x^2-12x+9=(2x-3)^2$.\nVerifica: $(2x-3)^2=4x^2-12x+9$.",
       "media": [],
       "practice": [
@@ -11675,7 +11675,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} + 16x + 64=(x + \\square)^{2}$",
+          "q": "Completa el número que falta: $x^{2} + 16x + 64=(x + \\square)^{2}$. Escribe solo el número.",
           "answer": "8",
           "why": "$\\sqrt{64}=8$ y $2\\cdot x\\cdot 8=16x$.",
           "level": 1
@@ -11683,7 +11683,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} + 14x + 49=(x + \\square)^{2}$",
+          "q": "Completa el número que falta: $x^{2} + 14x + 49=(x + \\square)^{2}$. Escribe solo el número.",
           "answer": "7",
           "why": "$\\sqrt{49}=7$ y $2\\cdot x\\cdot 7=14x$.",
           "level": 1
@@ -11691,7 +11691,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} + 22x + 121=(x + \\square)^{2}$",
+          "q": "Completa el número que falta: $x^{2} + 22x + 121=(x + \\square)^{2}$. Escribe solo el número.",
           "answer": "11",
           "why": "$\\sqrt{121}=11$ y $2\\cdot x\\cdot 11=22x$.",
           "level": 1
@@ -11699,7 +11699,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} + 8x + 16=(x + \\square)^{2}$",
+          "q": "Completa el número que falta: $x^{2} + 8x + 16=(x + \\square)^{2}$. Escribe solo el número.",
           "answer": "4",
           "why": "$\\sqrt{16}=4$ y $2\\cdot x\\cdot 4=8x$.",
           "level": 1
@@ -11707,7 +11707,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $x^{2} + 18x + 81=(x + \\square)^{2}$",
+          "q": "Completa el número que falta: $x^{2} + 18x + 81=(x + \\square)^{2}$. Escribe solo el número.",
           "answer": "9",
           "why": "$\\sqrt{81}=9$ y $2\\cdot x\\cdot 9=18x$.",
           "level": 1
@@ -11755,7 +11755,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x^{2} + 20x + 25=(2x + \\square)^{2}$",
+          "q": "Completa el número que falta: $4x^{2} + 20x + 25=(2x + \\square)^{2}$. Escribe solo el número.",
           "answer": "5",
           "why": "$\\sqrt{25}=5$ y se comprueba el doble producto: $2\\cdot 2x\\cdot 5=20x$.",
           "level": 2
@@ -11763,7 +11763,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $16x^{2} + 40x + 25=(4x + \\square)^{2}$",
+          "q": "Completa el número que falta: $16x^{2} + 40x + 25=(4x + \\square)^{2}$. Escribe solo el número.",
           "answer": "5",
           "why": "$\\sqrt{25}=5$ y se comprueba el doble producto: $2\\cdot 4x\\cdot 5=40x$.",
           "level": 2
@@ -11771,7 +11771,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $25x^{2} + 20x + 4=(5x + \\square)^{2}$",
+          "q": "Completa el número que falta: $25x^{2} + 20x + 4=(5x + \\square)^{2}$. Escribe solo el número.",
           "answer": "2",
           "why": "$\\sqrt{4}=2$ y se comprueba el doble producto: $2\\cdot 5x\\cdot 2=20x$.",
           "level": 2
@@ -11779,7 +11779,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $25x^{2} + 10x + 1=(5x + \\square)^{2}$",
+          "q": "Completa el número que falta: $25x^{2} + 10x + 1=(5x + \\square)^{2}$. Escribe solo el número.",
           "answer": "1",
           "why": "$\\sqrt{1}=1$ y se comprueba el doble producto: $2\\cdot 5x\\cdot 1=10x$.",
           "level": 2
@@ -11787,7 +11787,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $16x^{2} + 24x + 9=(4x + \\square)^{2}$",
+          "q": "Completa el número que falta: $16x^{2} + 24x + 9=(4x + \\square)^{2}$. Escribe solo el número.",
           "answer": "3",
           "why": "$\\sqrt{9}=3$ y se comprueba el doble producto: $2\\cdot 4x\\cdot 3=24x$.",
           "level": 2
@@ -12195,7 +12195,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $2x^{2} + 24x + 72=\\square\\,(x + 6)^{2}$",
+          "q": "Completa el número que falta: $2x^{2} + 24x + 72=\\square\\,(x + 6)^{2}$. Escribe solo el número.",
           "answer": "2",
           "why": "Factor común $2$: $2(x^2+12x+36)=2(x+6)^2$.",
           "level": 3
@@ -12203,7 +12203,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $2x^{2} + 20x + 50=\\square\\,(x + 5)^{2}$",
+          "q": "Completa el número que falta: $2x^{2} + 20x + 50=\\square\\,(x + 5)^{2}$. Escribe solo el número.",
           "answer": "2",
           "why": "Factor común $2$: $2(x^2+10x+25)=2(x+5)^2$.",
           "level": 3
@@ -12211,7 +12211,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $2x^{2} + 16x + 32=\\square\\,(x + 4)^{2}$",
+          "q": "Completa el número que falta: $2x^{2} + 16x + 32=\\square\\,(x + 4)^{2}$. Escribe solo el número.",
           "answer": "2",
           "why": "Factor común $2$: $2(x^2+8x+16)=2(x+4)^2$.",
           "level": 3
@@ -12219,7 +12219,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $5x^{2} + 20x + 20=\\square\\,(x + 2)^{2}$",
+          "q": "Completa el número que falta: $5x^{2} + 20x + 20=\\square\\,(x + 2)^{2}$. Escribe solo el número.",
           "answer": "5",
           "why": "Factor común $5$: $5(x^2+4x+4)=5(x+2)^2$.",
           "level": 3
@@ -12227,7 +12227,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número. $4x^{2} + 32x + 64=\\square\\,(x + 4)^{2}$",
+          "q": "Completa el número que falta: $4x^{2} + 32x + 64=\\square\\,(x + 4)^{2}$. Escribe solo el número.",
           "answer": "4",
           "why": "Factor común $4$: $4(x^2+8x+16)=4(x+4)^2$.",
           "level": 3
@@ -12280,7 +12280,7 @@
           "Sí: el lado es $x+6$",
           "Sí: el lado es $x+4$",
           "Sí: el lado es $x+2$",
-          "No: el término central no es el doble producto, no es el área de un cuadrado"
+          "No: el término central no es el doble producto"
         ],
         "correct": 3,
         "why": "Para ser $(x+2)^2$ el término central debería ser $4x$, y es $6x$.",
@@ -12436,7 +12436,7 @@
         {
           "q": "¿Puede $x^2+5x+4$ ser el área de un cuadrado con lado de la forma $x+a$?",
           "options": [
-            "No: el término central no es el doble producto, no es el área de un cuadrado",
+            "No: el término central no es el doble producto",
             "Sí: el lado es $x+5$",
             "Sí: el lado es $x+4$",
             "Sí: el lado es $x+2$"
@@ -12460,7 +12460,7 @@
         {
           "q": "¿Puede $x^2+3x+4$ ser el área de un cuadrado con lado de la forma $x+a$?",
           "options": [
-            "No: el término central no es el doble producto, no es el área de un cuadrado",
+            "No: el término central no es el doble producto",
             "Sí: el lado es $x+3$",
             "Sí: el lado es $x+4$",
             "Sí: el lado es $x+2$"
@@ -12486,7 +12486,7 @@
           "options": [
             "Sí: el lado es $x+12$",
             "Sí: el lado es $x+25$",
-            "No: el término central no es el doble producto, no es el área de un cuadrado",
+            "No: el término central no es el doble producto",
             "Sí: el lado es $x+5$"
           ],
           "correct": 2,
@@ -12522,7 +12522,7 @@
       "example4": "Escribe como cuadrado de un binomio: $9 x^{2} + 132 x y + 484 y^{2}$.\n\nResultado: $\\left(3 x + 22 y\\right)^{2}$.\nLas raíces de los extremos son $3 x$ y $22 y$. Comprueba que el término central es $132 x y$. Así se obtiene $\\left(3 x + 22 y\\right)^{2}$.",
       "learn": {
         "goal": "Al terminar podrás reconocer un **trinomio cuadrado perfecto**, comprobando el doble producto, y escribirlo como el cuadrado de un binomio.",
-        "idea": "Un trinomio es cuadrado perfecto si dos términos son cuadrados y el tercero es el doble producto de sus raíces, con signo más o menos.\n\nLas identidades inversas son $a^2+2ab+b^2=(a+b)^2$ y $a^2-2ab+b^2=(a-b)^2$. No basta con mirar los extremos: verifica el término central antes de escribir el cuadrado del binomio.",
+        "idea": "Como $(a+b)^2=a^2+2ab+b^2$, un trinomio con esa forma vuelve a ser el cuadrado de un binomio. Si el término central es negativo, resulta $(a-b)^2$.\n\nQue los extremos sean cuadrados no basta: el término central debe ser el **doble producto** de sus raíces.",
         "steps": {
           "title": "Factorizamos $x^2+6x+9$.",
           "items": [
@@ -12540,7 +12540,7 @@
             },
             {
               "math": "x^2+6x+9=(x+3)^2",
-              "why": "Es un trinomio cuadrado perfecto. **La factorización termina aquí.**"
+              "why": "Es un trinomio cuadrado perfecto."
             }
           ]
         },
@@ -12558,7 +12558,7 @@
               },
               {
                 "math": "4x^2-12x+9=(2x-3)^2",
-                "why": "El binomio lleva el signo del término central. **La factorización termina aquí.**"
+                "why": "El binomio lleva el signo del término central."
               }
             ]
           },
@@ -12575,24 +12575,24 @@
               },
               {
                 "math": "x^2+5x+9\\neq(x+3)^2",
-                "why": "**No** es un trinomio cuadrado perfecto: no basta mirar los extremos. **El análisis termina aquí.**"
+                "why": "**No** es un trinomio cuadrado perfecto: no basta mirar los extremos."
               }
             ]
           },
           {
-            "title": "Factorizamos $9a^2+30ab+25b^2$.",
+            "title": "Factorizamos $9x^2+30xy+25y^2$.",
             "items": [
               {
-                "math": "9a^2=(3a)^2,\\quad 25b^2=(5b)^2",
-                "why": "Las raíces de los extremos son $3a$ y $5b$."
+                "math": "9x^2=(3x)^2,\\quad 25y^2=(5y)^2",
+                "why": "Las raíces de los extremos son $3x$ y $5y$."
               },
               {
-                "math": "2\\cdot3a\\cdot5b=30ab\\ \\checkmark",
+                "math": "2\\cdot3x\\cdot5y=30xy\\ \\checkmark",
                 "why": "El término central coincide con el doble producto."
               },
               {
-                "math": "9a^2+30ab+25b^2=(3a+5b)^2",
-                "why": "Es un trinomio cuadrado perfecto. **La factorización termina aquí.**"
+                "math": "9x^2+30xy+25y^2=(3x+5y)^2",
+                "why": "Es un trinomio cuadrado perfecto."
               }
             ]
           }
@@ -12649,7 +12649,7 @@
       "group": 3,
       "symbol": "✧",
       "minutes": 40,
-      "concept": "Para factorizar $x^2+bx+c$, busca dos números $m$ y $n$ cuya suma sea $b$ y cuyo producto sea $c$. Entonces $x^2+bx+c=(x+m)(x+n)$.\n\nSi $c$ es negativo, los números tienen signos distintos. Revisa primero el factor común y los productos notables; después prueba suma y producto. No hallar factores enteros no demuestra que no existan factores reales. Aquí trabajamos con casos que sí admiten los factores indicados.\n\nSi el coeficiente de $x^2$ es $a\\neq1$ y no hay factor común, usa el **método $ac$**: busca dos números cuyo producto sea $a\\cdot c$ y cuya suma sea $b$, separa el término central con ellos y factoriza por **agrupación**.",
+      "concept": "Como $(x+m)(x+n)=x^2+(m+n)x+mn$, para factorizar $x^2+bx+c$ buscamos dos números que **sumen** $b$ y **multipliquen** $c$.\n\nSi el coeficiente de $x^2$ es $a\\neq1$ y no hay factor común, usamos el **método $ac$**: dos números que sumen $b$ y multipliquen $a\\cdot c$. Con ellos separamos el término central y factorizamos por **agrupación**.\n\nParte siempre por el factor común y luego cuenta los términos que quedan.",
       "example": "Factoriza $2x^2-2x-24$.\nExtrae $2$: $2(x^2-x-12)$.\nBusca suma $-1$ y producto $-12$: los números son $3$ y $-4$.\nResultado: $2(x+3)(x-4)$. Verifica: $2(x^2-x-12)=2x^2-2x-24$.",
       "media": [],
       "practice": [
@@ -13216,7 +13216,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $3x^{2} - 23x + 30=(3x - 5)(x + \\square)$",
+          "q": "Completa el número que falta: $3x^{2} - 23x + 30=(3x - 5)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "-6",
           "why": "$-5\\cdot\\square=30$, así que $\\square=-6$. Comprueba: $3x\\cdot(-6)+(-5)x=-23x$.",
           "level": 3
@@ -13224,7 +13224,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $3x^{2} + 4x - 4=(3x - 2)(x + \\square)$",
+          "q": "Completa el número que falta: $3x^{2} + 4x - 4=(3x - 2)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "2",
           "why": "$-2\\cdot\\square=-4$, así que $\\square=2$. Comprueba: $3x\\cdot(2)+(-2)x=4x$.",
           "level": 3
@@ -13232,7 +13232,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $2x^{2} + 5x - 42=(2x - 7)(x + \\square)$",
+          "q": "Completa el número que falta: $2x^{2} + 5x - 42=(2x - 7)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "6",
           "why": "$-7\\cdot\\square=-42$, así que $\\square=6$. Comprueba: $2x\\cdot(6)+(-7)x=5x$.",
           "level": 3
@@ -13240,7 +13240,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $5x^{2} + 27x + 10=(5x + 2)(x + \\square)$",
+          "q": "Completa el número que falta: $5x^{2} + 27x + 10=(5x + 2)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "5",
           "why": "$2\\cdot\\square=10$, así que $\\square=5$. Comprueba: $5x\\cdot(5)+(2)x=27x$.",
           "level": 3
@@ -13248,7 +13248,7 @@
         {
           "type": "input",
           "kind": "number",
-          "q": "Completa el número que falta. Escribe solo el número, con su signo. $4x^{2} - 9x - 28=(4x + 7)(x + \\square)$",
+          "q": "Completa el número que falta: $4x^{2} - 9x - 28=(4x + 7)(x + \\square)$. Escribe solo el número, con su signo.",
           "answer": "-4",
           "why": "$7\\cdot\\square=-28$, así que $\\square=-4$. Comprueba: $4x\\cdot(-4)+(7)x=-9x$.",
           "level": 3
@@ -13519,7 +13519,7 @@
           ]
         },
         {
-          "q": "La altura de un proyectil (en m) es $h=-5t^2+40t-60$. ¿Cuál es la expresión de $h$ factorizada completamente?",
+          "q": "Un proyectil se lanza desde la ladera de un cerro. Su altura respecto de la cima, en metros, es aproximadamente $h=-5t^2+40t-60$. ¿Cuál es la factorización completa de $h$?",
           "options": [
             "$-5\\left(t^{2} - 8t + 12\\right)$",
             "$\\left(t - 2\\right)\\left(t - 6\\right)$",
@@ -13587,7 +13587,7 @@
           ]
         },
         {
-          "q": "La altura de un proyectil (en m) es $h=-5t^2+30t-40$. ¿Cuál es la expresión de $h$ factorizada completamente?",
+          "q": "Un proyectil se lanza desde la ladera de un cerro. Su altura respecto de la cima, en metros, es aproximadamente $h=-5t^2+30t-40$. ¿Cuál es la factorización completa de $h$?",
           "options": [
             "$-5\\left(t + 2\\right)\\left(t + 4\\right)$",
             "$-5\\left(t^{2} - 6t + 8\\right)$",
@@ -13635,7 +13635,7 @@
           "why": "$x^2+5x+6=(x+3)(x+2)$; el otro lado es $x+2=10$ dm."
         },
         {
-          "q": "La altura de un proyectil (en m) es $h=-5t^2+45t-90$. ¿Cuál es la expresión de $h$ factorizada completamente?",
+          "q": "Un proyectil se lanza desde la ladera de un cerro. Su altura respecto de la cima, en metros, es aproximadamente $h=-5t^2+45t-90$. ¿Cuál es la factorización completa de $h$?",
           "options": [
             "$-5\\left(t + 3\\right)\\left(t + 6\\right)$",
             "$-5\\left(t^{2} - 9t + 18\\right)$",
@@ -13693,7 +13693,7 @@
           ]
         },
         {
-          "q": "La altura de un proyectil (en m) es $h=-5t^2+35t-60$. ¿Cuál es la expresión de $h$ factorizada completamente?",
+          "q": "Un proyectil se lanza desde la ladera de un cerro. Su altura respecto de la cima, en metros, es aproximadamente $h=-5t^2+35t-60$. ¿Cuál es la factorización completa de $h$?",
           "options": [
             "$-5\\left(t - 3\\right)\\left(t - 4\\right)$",
             "$-5\\left(t^{2} - 7t + 12\\right)$",
@@ -13733,7 +13733,7 @@
       "example4": "Factoriza completamente $9 x^{2} + 18 x - 891$.\n\nResultado: $9 \\left(x - 9\\right) \\left(x + 11\\right)$.\nPrimero extrae $9$. Busca números cuya suma sea $2$ y cuyo producto sea $-99$: $-9$ y $11$. Resultado: $9 \\left(x - 9\\right) \\left(x + 11\\right)$.",
       "learn": {
         "goal": "Al terminar podrás factorizar trinomios $x^2+bx+c$ buscando dos números por **suma y producto**, factorizar trinomios $ax^2+bx+c$ con $a\\neq1$ con el **método $ac$**, y elegir el método para factorizar **completamente**.",
-        "idea": "Para factorizar $x^2+bx+c$, busca dos números $m$ y $n$ cuya suma sea $b$ y cuyo producto sea $c$. Entonces $x^2+bx+c=(x+m)(x+n)$.\n\nSi $c$ es negativo, los números tienen signos distintos. Revisa primero el factor común y los productos notables; después prueba suma y producto. No hallar factores enteros no demuestra que no existan factores reales. Aquí trabajamos con casos que sí admiten los factores indicados.\n\nSi el coeficiente de $x^2$ es $a\\neq1$ y no hay factor común, usa el **método $ac$**: busca dos números cuyo producto sea $a\\cdot c$ y cuya suma sea $b$, separa el término central con ellos y factoriza por **agrupación**.",
+        "idea": "Como $(x+m)(x+n)=x^2+(m+n)x+mn$, para factorizar $x^2+bx+c$ buscamos dos números que **sumen** $b$ y **multipliquen** $c$.\n\nSi el coeficiente de $x^2$ es $a\\neq1$ y no hay factor común, usamos el **método $ac$**: dos números que sumen $b$ y multipliquen $a\\cdot c$. Con ellos separamos el término central y factorizamos por **agrupación**.\n\nParte siempre por el factor común y luego cuenta los términos que quedan.",
         "steps": {
           "title": "Factorizamos $x^2+7x+12$.",
           "items": [
@@ -13751,11 +13751,11 @@
             },
             {
               "math": "x^2+7x+12=(x+3)(x+4)",
-              "why": "Escribimos los dos binomios. **La factorización termina aquí.**"
+              "why": "Escribimos los dos binomios."
             },
             {
               "math": "x=1:\\quad 1+7+12=20,\\quad 4\\cdot5=20\\ \\checkmark",
-              "why": "**Verificación** (no forma parte de la factorización): con $x=1$, ambas expresiones valen $20$."
+              "why": "**Verificación:** con $x=1$, ambas expresiones valen $20$."
             }
           ]
         },
@@ -13773,7 +13773,7 @@
               },
               {
                 "math": "x^2-2x-15=(x-5)(x+3)",
-                "why": "Escribimos los dos binomios. **La factorización termina aquí.**"
+                "why": "Escribimos los dos binomios."
               }
             ]
           },
@@ -13798,11 +13798,11 @@
               },
               {
                 "math": "=(3x-5)(x-2)",
-                "why": "Sacamos el factor común $(3x-5)$. **La factorización termina aquí.**"
+                "why": "Sacamos el factor común $(3x-5)$."
               },
               {
-                "math": "x=0:\\quad 10,\\quad (-5)(-2)=10\\ \\checkmark",
-                "why": "**Verificación** (no forma parte de la factorización): con $x=0$, ambas expresiones valen $10$."
+                "math": "x=1:\\quad 3-11+10=2,\\quad (-2)(-1)=2\\ \\checkmark",
+                "why": "**Verificación:** con $x=1$, ambas expresiones valen $2$."
               }
             ]
           },
@@ -13819,7 +13819,7 @@
               },
               {
                 "math": "3(x-3)(x+3)",
-                "why": "Lo que queda tiene dos términos y es una diferencia de cuadrados, no un trinomio. **La factorización termina aquí.**"
+                "why": "Lo que queda tiene dos términos y es una diferencia de cuadrados, no un trinomio."
               }
             ]
           }
